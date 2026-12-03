@@ -3,25 +3,24 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 375,
+    "sampleSize": 405,
     "reliable": true,
     "source": "nar_pool",
-    "ownSampleSize": 15
+    "ownSampleSize": 24
   },
   "笠松": {
-    "q1": 0.7142857142857143,
+    "q1": 0.7410714285714286,
     "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 375,
+    "median": 0.9444444444444444,
+    "sampleSize": 36,
     "reliable": true,
-    "source": "nar_pool",
-    "ownSampleSize": 27
+    "source": "own"
   },
   "園田": {
-    "q1": 0.788888888888889,
+    "q1": 0.8285714285714285,
     "q3": 1,
-    "median": 0.875,
-    "sampleSize": 59,
+    "median": 1,
+    "sampleSize": 71,
     "reliable": true,
     "source": "own"
   },
@@ -53,7 +52,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 375,
+    "sampleSize": 405,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 29
@@ -86,7 +85,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 375,
+    "sampleSize": 405,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 29
@@ -95,7 +94,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 375,
+    "sampleSize": 405,
     "reliable": true,
     "source": "pool"
   },
@@ -108,9 +107,9 @@
     "source": "pool"
   },
   "_meta": {
-    "periodStart": "2026-10-02",
-    "periodEnd": "2026-12-02",
+    "periodStart": "2026-10-03",
+    "periodEnd": "2026-12-03",
     "months": 2,
-    "generatedAt": "2026-12-02T11:34:48.726Z"
+    "generatedAt": "2026-12-03T11:50:00.214Z"
   }
 }

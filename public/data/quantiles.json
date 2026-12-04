@@ -3,10 +3,10 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 395,
+    "sampleSize": 367,
     "reliable": true,
     "source": "nar_pool",
-    "ownSampleSize": 24
+    "ownSampleSize": 19
   },
   "笠松": {
     "q1": 0.7410714285714286,
@@ -25,26 +25,28 @@
     "source": "own"
   },
   "盛岡": {
-    "q1": 0.5714285714285714,
-    "q3": 0.875,
-    "median": 0.7142857142857143,
-    "sampleSize": 30,
+    "q1": 0.7142857142857143,
+    "q3": 1,
+    "median": 0.8571428571428571,
+    "sampleSize": 367,
     "reliable": true,
-    "source": "own"
+    "source": "nar_pool",
+    "ownSampleSize": 22
   },
   "金沢": {
-    "q1": 0.7625,
+    "q1": 0.7142857142857143,
     "q3": 1,
-    "median": 0.8660714285714286,
-    "sampleSize": 30,
+    "median": 0.8571428571428571,
+    "sampleSize": 367,
     "reliable": true,
-    "source": "own"
+    "source": "nar_pool",
+    "ownSampleSize": 22
   },
   "高知": {
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 39,
+    "sampleSize": 32,
     "reliable": true,
     "source": "own"
   },
@@ -52,7 +54,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 395,
+    "sampleSize": 367,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 29
@@ -85,7 +87,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 395,
+    "sampleSize": 367,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 29
@@ -94,7 +96,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 395,
+    "sampleSize": 367,
     "reliable": true,
     "source": "pool"
   },
@@ -107,9 +109,9 @@
     "source": "pool"
   },
   "_meta": {
-    "periodStart": "2026-10-04",
-    "periodEnd": "2026-12-04",
+    "periodStart": "2026-10-05",
+    "periodEnd": "2026-12-05",
     "months": 2,
-    "generatedAt": "2026-12-03T15:36:55.789Z"
+    "generatedAt": "2026-12-04T18:15:03.790Z"
   }
 }

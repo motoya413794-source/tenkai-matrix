@@ -1,9 +1,26 @@
 {
-  "園田": {
-    "q1": 0.8428571428571429,
+  "金沢": {
+    "q1": 0.7142857142857143,
     "q3": 1,
-    "median": 1,
-    "sampleSize": 76,
+    "median": 0.8571428571428571,
+    "sampleSize": 386,
+    "reliable": true,
+    "source": "nar_pool",
+    "ownSampleSize": 23
+  },
+  "名古屋": {
+    "q1": 0.75,
+    "q3": 1,
+    "median": 0.8888888888888888,
+    "sampleSize": 34,
+    "reliable": true,
+    "source": "own"
+  },
+  "園田": {
+    "q1": 0.7833333333333333,
+    "q3": 1,
+    "median": 0.8819444444444444,
+    "sampleSize": 82,
     "reliable": true,
     "source": "own"
   },
@@ -11,7 +28,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 374,
+    "sampleSize": 386,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 2
@@ -20,7 +37,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 374,
+    "sampleSize": 386,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 19
@@ -37,16 +54,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 374,
-    "reliable": true,
-    "source": "nar_pool",
-    "ownSampleSize": 22
-  },
-  "金沢": {
-    "q1": 0.7142857142857143,
-    "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 374,
+    "sampleSize": 386,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 22
@@ -63,7 +71,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 374,
+    "sampleSize": 386,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 29
@@ -92,20 +100,11 @@
     "reliable": true,
     "source": "own"
   },
-  "名古屋": {
-    "q1": 0.7142857142857143,
-    "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 374,
-    "reliable": true,
-    "source": "nar_pool",
-    "ownSampleSize": 29
-  },
   "_nar_pool": {
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 374,
+    "sampleSize": 386,
     "reliable": true,
     "source": "pool"
   },
@@ -121,6 +120,6 @@
     "periodStart": "2026-10-11",
     "periodEnd": "2026-12-11",
     "months": 2,
-    "generatedAt": "2026-12-11T02:48:20.567Z"
+    "generatedAt": "2026-12-11T06:24:54.742Z"
   }
 }

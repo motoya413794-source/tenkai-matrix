@@ -1,9 +1,17 @@
 {
+  "高知": {
+    "q1": 0.7142857142857143,
+    "q3": 1,
+    "median": 0.8571428571428571,
+    "sampleSize": 33,
+    "reliable": true,
+    "source": "own"
+  },
   "金沢": {
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 386,
+    "sampleSize": 387,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 23
@@ -28,7 +36,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 386,
+    "sampleSize": 387,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 2
@@ -37,7 +45,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 386,
+    "sampleSize": 387,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 19
@@ -54,24 +62,16 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 386,
+    "sampleSize": 387,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 22
-  },
-  "高知": {
-    "q1": 0.7142857142857143,
-    "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 32,
-    "reliable": true,
-    "source": "own"
   },
   "佐賀": {
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 386,
+    "sampleSize": 387,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 29
@@ -104,7 +104,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 386,
+    "sampleSize": 387,
     "reliable": true,
     "source": "pool"
   },
@@ -120,6 +120,6 @@
     "periodStart": "2026-10-12",
     "periodEnd": "2026-12-12",
     "months": 2,
-    "generatedAt": "2026-12-12T02:41:59.524Z"
+    "generatedAt": "2026-12-12T06:23:25.409Z"
   }
 }

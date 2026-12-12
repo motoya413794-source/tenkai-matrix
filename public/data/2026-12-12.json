@@ -439,8 +439,8 @@
         "weather": null,
         "kaisaiDay": 3,
         "winTime": "2:00.9",
-        "totalHorses": 5,
-        "totalGroups": 0,
+        "totalHorses": 18,
+        "totalGroups": 9,
         "horses": [
           {
             "finish": "1",
@@ -448,7 +448,7 @@
             "jockey": "戸崎圭",
             "popularity": 1,
             "odds": 2.1,
-            "groupIdx": null
+            "groupIdx": 2
           },
           {
             "finish": "2",
@@ -456,7 +456,7 @@
             "jockey": "丹内",
             "popularity": 3,
             "odds": 9,
-            "groupIdx": null
+            "groupIdx": 4
           },
           {
             "finish": "3",
@@ -464,7 +464,7 @@
             "jockey": "嶋田",
             "popularity": 4,
             "odds": 9.3,
-            "groupIdx": null
+            "groupIdx": 3
           },
           {
             "finish": "4",
@@ -472,7 +472,7 @@
             "jockey": "◇小林美",
             "popularity": 9,
             "odds": 37.7,
-            "groupIdx": null
+            "groupIdx": 6
           },
           {
             "finish": "5",
@@ -480,12 +480,116 @@
             "jockey": "木幡巧",
             "popularity": 5,
             "odds": 10,
-            "groupIdx": null
+            "groupIdx": 1
+          },
+          {
+            "finish": "6",
+            "name": "テイクユアタイム",
+            "jockey": "原",
+            "popularity": 10,
+            "odds": 42.4,
+            "groupIdx": 7
+          },
+          {
+            "finish": "7",
+            "name": "ナムラジョン",
+            "jockey": "▲佐藤",
+            "popularity": 18,
+            "odds": 698.4,
+            "groupIdx": 8
+          },
+          {
+            "finish": "8",
+            "name": "セイウンオオゾラ",
+            "jockey": "石橋脩",
+            "popularity": 16,
+            "odds": 213.5,
+            "groupIdx": 3
+          },
+          {
+            "finish": "9",
+            "name": "ヤマメゴリュウ",
+            "jockey": "田辺",
+            "popularity": 2,
+            "odds": 4.8,
+            "groupIdx": 5
+          },
+          {
+            "finish": "10",
+            "name": "ランパディアス",
+            "jockey": "マーカ",
+            "popularity": 6,
+            "odds": 15,
+            "groupIdx": 5
+          },
+          {
+            "finish": "11",
+            "name": "ヴォルシエル",
+            "jockey": "横山武",
+            "popularity": 12,
+            "odds": 47.4,
+            "groupIdx": 9
+          },
+          {
+            "finish": "12",
+            "name": "マジックパール",
+            "jockey": "横山琉",
+            "popularity": 14,
+            "odds": 95.4,
+            "groupIdx": 5
+          },
+          {
+            "finish": "13",
+            "name": "セイルトゥグローリ",
+            "jockey": "大野",
+            "popularity": 11,
+            "odds": 43.3,
+            "groupIdx": 5
+          },
+          {
+            "finish": "14",
+            "name": "ラインディアーナ",
+            "jockey": "武藤",
+            "popularity": 13,
+            "odds": 74.9,
+            "groupIdx": 6
+          },
+          {
+            "finish": "15",
+            "name": "キャッチアップ",
+            "jockey": "▲遠藤",
+            "popularity": 17,
+            "odds": 684.9,
+            "groupIdx": 4
+          },
+          {
+            "finish": "16",
+            "name": "ロックリヴァーブ",
+            "jockey": "荻野極",
+            "popularity": 7,
+            "odds": 32,
+            "groupIdx": 9
+          },
+          {
+            "finish": "17",
+            "name": "ラインフライト",
+            "jockey": "三浦",
+            "popularity": 15,
+            "odds": 105.7,
+            "groupIdx": 8
+          },
+          {
+            "finish": "18",
+            "name": "トパーズプレミア",
+            "jockey": "菅原明",
+            "popularity": 8,
+            "odds": 33.7,
+            "groupIdx": 4
           }
         ],
         "margin": 4,
         "margin3": 4,
-        "_corner4": ""
+        "_corner4": "1,2(6,10)(4,9,14)(3,5,12,15)(7,18)16(11,17)(8,13)"
       },
       {
         "name": "中山5R 12/12",
@@ -497,13 +601,134 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "1:50.3",
+        "totalHorses": 15,
+        "totalGroups": 10,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "ベラジオレガリア",
+            "jockey": "武藤",
+            "popularity": 4,
+            "odds": 6.1,
+            "groupIdx": 1
+          },
+          {
+            "finish": "2",
+            "name": "ギフトオブゴールド",
+            "jockey": "田辺",
+            "popularity": 8,
+            "odds": 32.3,
+            "groupIdx": 3
+          },
+          {
+            "finish": "3",
+            "name": "アルデニクス",
+            "jockey": "大野",
+            "popularity": 2,
+            "odds": 4.3,
+            "groupIdx": 3
+          },
+          {
+            "finish": "4",
+            "name": "ルージュアルシーヴ",
+            "jockey": "戸崎圭",
+            "popularity": 1,
+            "odds": 3.2,
+            "groupIdx": 4
+          },
+          {
+            "finish": "5",
+            "name": "ペアスタードライブ",
+            "jockey": "内田博",
+            "popularity": 16,
+            "odds": 232.7,
+            "groupIdx": 6
+          },
+          {
+            "finish": "6",
+            "name": "オリジナルギフト",
+            "jockey": "丹内",
+            "popularity": 14,
+            "odds": 128.7,
+            "groupIdx": 7
+          },
+          {
+            "finish": "7",
+            "name": "ルーチェリスクレア",
+            "jockey": "石橋脩",
+            "popularity": 13,
+            "odds": 107.3,
+            "groupIdx": 8
+          },
+          {
+            "finish": "8",
+            "name": "ノヴェルスウェル",
+            "jockey": "菅原明",
+            "popularity": 6,
+            "odds": 11.7,
+            "groupIdx": 2
+          },
+          {
+            "finish": "9",
+            "name": "レイシャル",
+            "jockey": "三浦",
+            "popularity": 9,
+            "odds": 52.4,
+            "groupIdx": 4
+          },
+          {
+            "finish": "10",
+            "name": "ダズリングキック",
+            "jockey": "原",
+            "popularity": 15,
+            "odds": 172.6,
+            "groupIdx": 6
+          },
+          {
+            "finish": "11",
+            "name": "イシュバランケ",
+            "jockey": "横山武",
+            "popularity": 3,
+            "odds": 5.2,
+            "groupIdx": 6
+          },
+          {
+            "finish": "12",
+            "name": "セオドア",
+            "jockey": "木幡巧",
+            "popularity": 7,
+            "odds": 24.2,
+            "groupIdx": 5
+          },
+          {
+            "finish": "13",
+            "name": "ツクバグルーヴィー",
+            "jockey": "▲遠藤",
+            "popularity": 11,
+            "odds": 103.2,
+            "groupIdx": 10
+          },
+          {
+            "finish": "14",
+            "name": "サラトガピクルス",
+            "jockey": "荻野極",
+            "popularity": 5,
+            "odds": 7.8,
+            "groupIdx": 4
+          },
+          {
+            "finish": "15",
+            "name": "サトミノライガ",
+            "jockey": "津村",
+            "popularity": 10,
+            "odds": 81.4,
+            "groupIdx": 9
+          }
+        ],
+        "margin": 5,
+        "margin3": 6.1,
+        "_corner4": "6,9(2,11)(4,14,13)1(12,5,10)8,16,15,73"
       },
       {
         "name": "中山6R 12/12",
@@ -515,13 +740,86 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "1:54.7",
+        "totalHorses": 9,
+        "totalGroups": 7,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "ベブレンハイム",
+            "jockey": "田辺",
+            "popularity": 2,
+            "odds": 3.2,
+            "groupIdx": 1
+          },
+          {
+            "finish": "2",
+            "name": "アエロパルケ",
+            "jockey": "丹内",
+            "popularity": 3,
+            "odds": 4.3,
+            "groupIdx": 2
+          },
+          {
+            "finish": "3",
+            "name": "ケイツーグルデン",
+            "jockey": "横山武",
+            "popularity": 1,
+            "odds": 2.4,
+            "groupIdx": 2
+          },
+          {
+            "finish": "4",
+            "name": "デシードクレエール",
+            "jockey": "柴田大",
+            "popularity": 8,
+            "odds": 60.9,
+            "groupIdx": 5
+          },
+          {
+            "finish": "5",
+            "name": "ヴィクトリーリフト",
+            "jockey": "プーシ",
+            "popularity": 4,
+            "odds": 6.8,
+            "groupIdx": 4
+          },
+          {
+            "finish": "6",
+            "name": "ルクスヴェリタス",
+            "jockey": "原",
+            "popularity": 5,
+            "odds": 17,
+            "groupIdx": 4
+          },
+          {
+            "finish": "7",
+            "name": "メロンミルフィーユ",
+            "jockey": "三浦",
+            "popularity": 6,
+            "odds": 19.1,
+            "groupIdx": 2
+          },
+          {
+            "finish": "8",
+            "name": "ルクステイル",
+            "jockey": "大野",
+            "popularity": 7,
+            "odds": 42,
+            "groupIdx": 7
+          },
+          {
+            "finish": "9",
+            "name": "ナックカナロア",
+            "jockey": "原田和",
+            "popularity": 9,
+            "odds": 89,
+            "groupIdx": 7
+          }
+        ],
+        "margin": 99,
+        "margin3": 99,
+        "_corner4": "2(4,3,7)-(1,8)6-(9,5)"
       },
       {
         "name": "中山7R 12/12",
@@ -533,13 +831,142 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "1:09.6",
+        "totalHorses": 16,
+        "totalGroups": 13,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "トウカイレオ",
+            "jockey": "丹内",
+            "popularity": 1,
+            "odds": 2.4,
+            "groupIdx": 1
+          },
+          {
+            "finish": "2",
+            "name": "マックスキュー",
+            "jockey": "マーカ",
+            "popularity": 2,
+            "odds": 2.5,
+            "groupIdx": 2
+          },
+          {
+            "finish": "3",
+            "name": "ハウリングウィンド",
+            "jockey": "大野",
+            "popularity": 4,
+            "odds": 11.5,
+            "groupIdx": 3
+          },
+          {
+            "finish": "4",
+            "name": "ミッシオーネ",
+            "jockey": "プーシ",
+            "popularity": 11,
+            "odds": 80.1,
+            "groupIdx": 3
+          },
+          {
+            "finish": "5",
+            "name": "リアライズタキオン",
+            "jockey": "☆長浜",
+            "popularity": 10,
+            "odds": 57.1,
+            "groupIdx": 7
+          },
+          {
+            "finish": "6",
+            "name": "カツノテンス",
+            "jockey": "▲遠藤",
+            "popularity": 13,
+            "odds": 232.3,
+            "groupIdx": 4
+          },
+          {
+            "finish": "7",
+            "name": "トニケンサンバ",
+            "jockey": "津村",
+            "popularity": 3,
+            "odds": 7.7,
+            "groupIdx": 6
+          },
+          {
+            "finish": "8",
+            "name": "ムーンブランシュ",
+            "jockey": "木幡巧",
+            "popularity": 5,
+            "odds": 11.6,
+            "groupIdx": 10
+          },
+          {
+            "finish": "9",
+            "name": "タイセイブルーム",
+            "jockey": "黛",
+            "popularity": 6,
+            "odds": 22.8,
+            "groupIdx": 9
+          },
+          {
+            "finish": "10",
+            "name": "シェーンルスカ",
+            "jockey": "木幡初",
+            "popularity": 15,
+            "odds": 268.9,
+            "groupIdx": 8
+          },
+          {
+            "finish": "11",
+            "name": "アイスブレイカー",
+            "jockey": "江田照",
+            "popularity": 14,
+            "odds": 268.3,
+            "groupIdx": 11
+          },
+          {
+            "finish": "12",
+            "name": "アイファーファイト",
+            "jockey": "内田博",
+            "popularity": 8,
+            "odds": 54.8,
+            "groupIdx": 9
+          },
+          {
+            "finish": "13",
+            "name": "スペードギニー",
+            "jockey": "野中",
+            "popularity": 9,
+            "odds": 56.5,
+            "groupIdx": 10
+          },
+          {
+            "finish": "14",
+            "name": "カスターニエ",
+            "jockey": "★谷原",
+            "popularity": 12,
+            "odds": 161,
+            "groupIdx": 11
+          },
+          {
+            "finish": "15",
+            "name": "ヘイルメリーラン",
+            "jockey": "杉原",
+            "popularity": 16,
+            "odds": 491,
+            "groupIdx": 12
+          },
+          {
+            "finish": "16",
+            "name": "ダイユウヴェンティ",
+            "jockey": "◇小林美",
+            "popularity": 7,
+            "odds": 47.7,
+            "groupIdx": 13
+          }
+        ],
+        "margin": 3,
+        "margin3": 8,
+        "_corner4": "7,15(1,12)4-10,5,9(8,14)(6,11)(3,16)13,2"
       },
       {
         "name": "中山8R 12/12",
@@ -551,13 +978,110 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
+        "winTime": "1:51.2",
+        "totalHorses": 12,
+        "totalGroups": 7,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "ユアフェリシティ",
+            "jockey": "原田和",
+            "popularity": 1,
+            "odds": 2.7,
+            "groupIdx": 1
+          },
+          {
+            "finish": "2",
+            "name": "ユイノマチブセ",
+            "jockey": "木幡初",
+            "popularity": 9,
+            "odds": 35.2,
+            "groupIdx": 1
+          },
+          {
+            "finish": "3",
+            "name": "ヴァズレーヌ",
+            "jockey": "荻野極",
+            "popularity": 8,
+            "odds": 34.5,
+            "groupIdx": 5
+          },
+          {
+            "finish": "4",
+            "name": "ホレーショ",
+            "jockey": "杉原",
+            "popularity": 3,
+            "odds": 5.3,
+            "groupIdx": 3
+          },
+          {
+            "finish": "5",
+            "name": "ローズマイスター",
+            "jockey": "マーカ",
+            "popularity": 4,
+            "odds": 6.6,
+            "groupIdx": 3
+          },
+          {
+            "finish": "6",
+            "name": "ブレードサクセス",
+            "jockey": "丹内",
+            "popularity": 11,
+            "odds": 38.4,
+            "groupIdx": 2
+          },
+          {
+            "finish": "7",
+            "name": "ホウオウフェイント",
+            "jockey": "プーシ",
+            "popularity": 12,
+            "odds": 94.1,
+            "groupIdx": 2
+          },
+          {
+            "finish": "8",
+            "name": "ストロングエース",
+            "jockey": "石橋脩",
+            "popularity": 10,
+            "odds": 36.7,
+            "groupIdx": 7
+          },
+          {
+            "finish": "9",
+            "name": "ピコシー",
+            "jockey": "菅原明",
+            "popularity": 6,
+            "odds": 14.3,
+            "groupIdx": 2
+          },
+          {
+            "finish": "10",
+            "name": "ミヤジテン",
+            "jockey": "江田照",
+            "popularity": 7,
+            "odds": 23.1,
+            "groupIdx": 3
+          },
+          {
+            "finish": "11",
+            "name": "ファルコンミノル",
+            "jockey": "田辺",
+            "popularity": 5,
+            "odds": 10.2,
+            "groupIdx": 5
+          },
+          {
+            "finish": "12",
+            "name": "クリムゾンリーフ",
+            "jockey": "◇小林美",
+            "popularity": 2,
+            "odds": 4.6,
+            "groupIdx": 7
+          }
+        ],
         "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "margin3": 3,
+        "_corner4": "(*6,11)(5,3,12)(1,10,9)-(8,7)-(4,2)"
       },
       {
         "name": "中山9R 12/12",
@@ -569,13 +1093,94 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "1:08.2",
+        "totalHorses": 10,
+        "totalGroups": 7,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "ミエノヴィヴィッド",
+            "jockey": "三浦",
+            "popularity": 1,
+            "odds": 1.8,
+            "groupIdx": 2
+          },
+          {
+            "finish": "2",
+            "name": "シドニーハーバー",
+            "jockey": "荻野極",
+            "popularity": 2,
+            "odds": 3.5,
+            "groupIdx": 3
+          },
+          {
+            "finish": "3",
+            "name": "ラホーヤアイズ",
+            "jockey": "石川",
+            "popularity": 4,
+            "odds": 9.6,
+            "groupIdx": 1
+          },
+          {
+            "finish": "4",
+            "name": "ラヴィサンエール",
+            "jockey": "丹内",
+            "popularity": 5,
+            "odds": 15.6,
+            "groupIdx": 3
+          },
+          {
+            "finish": "5",
+            "name": "ベルメグスタ",
+            "jockey": "長浜",
+            "popularity": 10,
+            "odds": 178.1,
+            "groupIdx": 2
+          },
+          {
+            "finish": "6",
+            "name": "ピクニックマーチ",
+            "jockey": "木幡初",
+            "popularity": 8,
+            "odds": 110.4,
+            "groupIdx": 1
+          },
+          {
+            "finish": "7",
+            "name": "ショウナンハーヴェ",
+            "jockey": "津村",
+            "popularity": 7,
+            "odds": 55.7,
+            "groupIdx": 4
+          },
+          {
+            "finish": "8",
+            "name": "ダマスク",
+            "jockey": "黛",
+            "popularity": 9,
+            "odds": 161,
+            "groupIdx": 5
+          },
+          {
+            "finish": "9",
+            "name": "タクティシアン",
+            "jockey": "マーカ",
+            "popularity": 3,
+            "odds": 6.4,
+            "groupIdx": 4
+          },
+          {
+            "finish": "10",
+            "name": "ロジパンドラ",
+            "jockey": "戸崎圭",
+            "popularity": 6,
+            "odds": 17.1,
+            "groupIdx": 7
+          }
+        ],
+        "margin": 1.1,
+        "margin3": 2.2,
+        "_corner4": "(*4,6)(2,8)(1,5)(3,7)9-10"
       },
       {
         "name": "中山10R 12/12",
@@ -587,13 +1192,126 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "1:09.0",
+        "totalHorses": 14,
+        "totalGroups": 11,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "モーゲンセン",
+            "jockey": "田辺",
+            "popularity": 2,
+            "odds": 4.5,
+            "groupIdx": 1
+          },
+          {
+            "finish": "2",
+            "name": "ポッドソル",
+            "jockey": "石川",
+            "popularity": 6,
+            "odds": 12.7,
+            "groupIdx": 1
+          },
+          {
+            "finish": "3",
+            "name": "ラインジーク",
+            "jockey": "津村",
+            "popularity": 3,
+            "odds": 7.3,
+            "groupIdx": 5
+          },
+          {
+            "finish": "4",
+            "name": "アイアムイチバン",
+            "jockey": "大野",
+            "popularity": 8,
+            "odds": 22.3,
+            "groupIdx": 5
+          },
+          {
+            "finish": "5",
+            "name": "トーアジョウトウ",
+            "jockey": "黛",
+            "popularity": 7,
+            "odds": 13.4,
+            "groupIdx": 2
+          },
+          {
+            "finish": "6",
+            "name": "ハヤテノツバサ",
+            "jockey": "原",
+            "popularity": 5,
+            "odds": 11.8,
+            "groupIdx": 4
+          },
+          {
+            "finish": "7",
+            "name": "ジャーヴィス",
+            "jockey": "内田博",
+            "popularity": 12,
+            "odds": 41.6,
+            "groupIdx": 9
+          },
+          {
+            "finish": "8",
+            "name": "オカメノコイ",
+            "jockey": "小林美",
+            "popularity": 10,
+            "odds": 25.8,
+            "groupIdx": 11
+          },
+          {
+            "finish": "9",
+            "name": "ワンダラー",
+            "jockey": "丹内",
+            "popularity": 4,
+            "odds": 8.1,
+            "groupIdx": 7
+          },
+          {
+            "finish": "10",
+            "name": "サンドブラスト",
+            "jockey": "横山琉",
+            "popularity": 9,
+            "odds": 23.9,
+            "groupIdx": 7
+          },
+          {
+            "finish": "11",
+            "name": "ショウナンハクウン",
+            "jockey": "荻野極",
+            "popularity": 14,
+            "odds": 65.7,
+            "groupIdx": 6
+          },
+          {
+            "finish": "12",
+            "name": "アシャカトベ",
+            "jockey": "横山武",
+            "popularity": 1,
+            "odds": 3.1,
+            "groupIdx": 6
+          },
+          {
+            "finish": "13",
+            "name": "クーデール",
+            "jockey": "武藤",
+            "popularity": 13,
+            "odds": 47.9,
+            "groupIdx": 4
+          },
+          {
+            "finish": "14",
+            "name": "ロサンゼルス",
+            "jockey": "マーカ",
+            "popularity": 11,
+            "odds": 29,
+            "groupIdx": 5
+          }
+        ],
+        "margin": 3,
+        "margin3": 6.1,
+        "_corner4": "(*8,5)7-(1,10)(11,12,3)(9,14)(2,4)-13-6"
       },
       {
         "name": "中山11R 12/12",
@@ -1044,13 +1762,134 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
+        "winTime": "1:22.0",
+        "totalHorses": 15,
+        "totalGroups": 10,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "ミルトムーン",
+            "jockey": "▲和田陽",
+            "popularity": 14,
+            "odds": 176.9,
+            "groupIdx": 6
+          },
+          {
+            "finish": "2",
+            "name": "ビップアーシャ",
+            "jockey": "Ｍデム",
+            "popularity": 5,
+            "odds": 15,
+            "groupIdx": 8
+          },
+          {
+            "finish": "3",
+            "name": "エリカリヴァプール",
+            "jockey": "北村友",
+            "popularity": 2,
+            "odds": 3.1,
+            "groupIdx": 4
+          },
+          {
+            "finish": "4",
+            "name": "スリーロンシャン",
+            "jockey": "幸",
+            "popularity": 8,
+            "odds": 36.4,
+            "groupIdx": 5
+          },
+          {
+            "finish": "5",
+            "name": "ランスオブボニー",
+            "jockey": "武豊",
+            "popularity": 4,
+            "odds": 8.3,
+            "groupIdx": 8
+          },
+          {
+            "finish": "6",
+            "name": "キズミザノリッチ",
+            "jockey": "吉田隼",
+            "popularity": 13,
+            "odds": 147.7,
+            "groupIdx": 6
+          },
+          {
+            "finish": "7",
+            "name": "ゴルゴンドルチェ",
+            "jockey": "小崎",
+            "popularity": 10,
+            "odds": 68.9,
+            "groupIdx": 3
+          },
+          {
+            "finish": "8",
+            "name": "ルナシェール",
+            "jockey": "菱田",
+            "popularity": 9,
+            "odds": 44.6,
+            "groupIdx": 2
+          },
+          {
+            "finish": "9",
+            "name": "ドラゴングレイス",
+            "jockey": "川田",
+            "popularity": 1,
+            "odds": 2.8,
+            "groupIdx": 2
+          },
+          {
+            "finish": "10",
+            "name": "ホウオウブリッジ",
+            "jockey": "高倉",
+            "popularity": 12,
+            "odds": 127.3,
+            "groupIdx": 3
+          },
+          {
+            "finish": "11",
+            "name": "スペシャルボックス",
+            "jockey": "田口",
+            "popularity": 3,
+            "odds": 4.8,
+            "groupIdx": 1
+          },
+          {
+            "finish": "12",
+            "name": "フランデレン",
+            "jockey": "◇今村",
+            "popularity": 7,
+            "odds": 27.2,
+            "groupIdx": 4
+          },
+          {
+            "finish": "13",
+            "name": "テンルミネスレディ",
+            "jockey": "松若",
+            "popularity": 6,
+            "odds": 18.4,
+            "groupIdx": 3
+          },
+          {
+            "finish": "14",
+            "name": "マーガレットレガロ",
+            "jockey": "角田和",
+            "popularity": 11,
+            "odds": 106.4,
+            "groupIdx": 10
+          },
+          {
+            "finish": "15",
+            "name": "キーチラティーニ",
+            "jockey": "国分恭",
+            "popularity": 15,
+            "odds": 402.7,
+            "groupIdx": 7
+          }
+        ],
         "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "margin3": 1.3,
+        "_corner4": "14(4,13)(5,8,15)(1,12)11(2,10)3(9,7)-6"
       },
       {
         "name": "阪神6R 12/12",
@@ -1062,13 +1901,94 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "1:26.5",
+        "totalHorses": 10,
+        "totalGroups": 8,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "ブルースプリング",
+            "jockey": "▲和田陽",
+            "popularity": 2,
+            "odds": 6.3,
+            "groupIdx": 3
+          },
+          {
+            "finish": "2",
+            "name": "ジーティーイーリス",
+            "jockey": "坂井",
+            "popularity": 1,
+            "odds": 1.6,
+            "groupIdx": 1
+          },
+          {
+            "finish": "3",
+            "name": "シーオーツー",
+            "jockey": "角田和",
+            "popularity": 9,
+            "odds": 64.8,
+            "groupIdx": 2
+          },
+          {
+            "finish": "4",
+            "name": "レジシア",
+            "jockey": "古川吉",
+            "popularity": 4,
+            "odds": 6.9,
+            "groupIdx": 6
+          },
+          {
+            "finish": "5",
+            "name": "アンセスター",
+            "jockey": "川須",
+            "popularity": 6,
+            "odds": 20.5,
+            "groupIdx": 5
+          },
+          {
+            "finish": "6",
+            "name": "ローザセレステ",
+            "jockey": "田口",
+            "popularity": 3,
+            "odds": 6.9,
+            "groupIdx": 8
+          },
+          {
+            "finish": "7",
+            "name": "アサカラゴキゲン",
+            "jockey": "松若",
+            "popularity": 7,
+            "odds": 28.4,
+            "groupIdx": 5
+          },
+          {
+            "finish": "8",
+            "name": "タガノシンフォニー",
+            "jockey": "吉田隼",
+            "popularity": 8,
+            "odds": 29.2,
+            "groupIdx": 3
+          },
+          {
+            "finish": "9",
+            "name": "エイヨーベルベット",
+            "jockey": "菱田",
+            "popularity": 10,
+            "odds": 132.3,
+            "groupIdx": 3
+          },
+          {
+            "finish": "10",
+            "name": "メイショウエポワス",
+            "jockey": "太宰",
+            "popularity": 5,
+            "odds": 15.7,
+            "groupIdx": 1
+          }
+        ],
+        "margin": 1.1,
+        "margin3": 4.1,
+        "_corner4": "(3,*9)10(4,2,7)-(6,5)8-1"
       },
       {
         "name": "阪神7R 12/12",
@@ -1080,13 +2000,118 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "1:54.2",
+        "totalHorses": 13,
+        "totalGroups": 9,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "ショコラプリン",
+            "jockey": "坂井",
+            "popularity": 1,
+            "odds": 3.2,
+            "groupIdx": 1
+          },
+          {
+            "finish": "2",
+            "name": "アキノビューティー",
+            "jockey": "鮫島良",
+            "popularity": 2,
+            "odds": 3.7,
+            "groupIdx": 4
+          },
+          {
+            "finish": "3",
+            "name": "キタノサリスカ",
+            "jockey": "▲和田陽",
+            "popularity": 9,
+            "odds": 26.5,
+            "groupIdx": 1
+          },
+          {
+            "finish": "4",
+            "name": "ミルボナー",
+            "jockey": "武豊",
+            "popularity": 3,
+            "odds": 5.5,
+            "groupIdx": 3
+          },
+          {
+            "finish": "5",
+            "name": "レザーアンドレース",
+            "jockey": "松若",
+            "popularity": 7,
+            "odds": 19.7,
+            "groupIdx": 5
+          },
+          {
+            "finish": "6",
+            "name": "コズミックフレア",
+            "jockey": "幸",
+            "popularity": 8,
+            "odds": 22.8,
+            "groupIdx": 3
+          },
+          {
+            "finish": "7",
+            "name": "メイショウアカリ",
+            "jockey": "太宰",
+            "popularity": 11,
+            "odds": 55.2,
+            "groupIdx": 4
+          },
+          {
+            "finish": "8",
+            "name": "プルーフリーディン",
+            "jockey": "▲大久保",
+            "popularity": 6,
+            "odds": 16.9,
+            "groupIdx": 2
+          },
+          {
+            "finish": "9",
+            "name": "シゲルオトヒメ",
+            "jockey": "川須",
+            "popularity": 12,
+            "odds": 265.3,
+            "groupIdx": 7
+          },
+          {
+            "finish": "10",
+            "name": "ウィズクィーン",
+            "jockey": "北村友",
+            "popularity": 5,
+            "odds": 9.6,
+            "groupIdx": 2
+          },
+          {
+            "finish": "11",
+            "name": "デルマザオウ",
+            "jockey": "小崎",
+            "popularity": 10,
+            "odds": 38.9,
+            "groupIdx": 4
+          },
+          {
+            "finish": "12",
+            "name": "プレデンシア",
+            "jockey": "Ｍデム",
+            "popularity": 4,
+            "odds": 6.8,
+            "groupIdx": 4
+          },
+          {
+            "finish": "13",
+            "name": "ヤスヒロゴーエン",
+            "jockey": "国分優",
+            "popularity": 13,
+            "odds": 276.3,
+            "groupIdx": 9
+          }
+        ],
+        "margin": 2.1,
+        "margin3": 5.1,
+        "_corner4": "(*12,4)(5,11)(3,7)(2,13,8,9)1-10-6"
       },
       {
         "name": "阪神8R 12/12",
@@ -1098,13 +2123,102 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
+        "winTime": "1:12.6",
+        "totalHorses": 11,
+        "totalGroups": 9,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "ヴィエントデコラ",
+            "jockey": "坂井",
+            "popularity": 1,
+            "odds": 2.9,
+            "groupIdx": 3
+          },
+          {
+            "finish": "2",
+            "name": "アームズレジェンド",
+            "jockey": "菱田",
+            "popularity": 5,
+            "odds": 11.5,
+            "groupIdx": 2
+          },
+          {
+            "finish": "3",
+            "name": "ワイドデコラシオン",
+            "jockey": "松若",
+            "popularity": 3,
+            "odds": 4.3,
+            "groupIdx": 1
+          },
+          {
+            "finish": "4",
+            "name": "モズオサキニ",
+            "jockey": "田口",
+            "popularity": 6,
+            "odds": 14.2,
+            "groupIdx": 4
+          },
+          {
+            "finish": "5",
+            "name": "メイショウテリオス",
+            "jockey": "古川吉",
+            "popularity": 9,
+            "odds": 33.7,
+            "groupIdx": 2
+          },
+          {
+            "finish": "6",
+            "name": "ミスヘンリー",
+            "jockey": "幸",
+            "popularity": 4,
+            "odds": 9.4,
+            "groupIdx": 7
+          },
+          {
+            "finish": "7",
+            "name": "オンザマーチ",
+            "jockey": "▲和田陽",
+            "popularity": 7,
+            "odds": 18.2,
+            "groupIdx": 9
+          },
+          {
+            "finish": "8",
+            "name": "アーリントンロウ",
+            "jockey": "◇今村",
+            "popularity": 2,
+            "odds": 3.8,
+            "groupIdx": 6
+          },
+          {
+            "finish": "9",
+            "name": "モズイージス",
+            "jockey": "▲大久保",
+            "popularity": 11,
+            "odds": 67.5,
+            "groupIdx": 3
+          },
+          {
+            "finish": "10",
+            "name": "フィラーエ",
+            "jockey": "国分恭",
+            "popularity": 8,
+            "odds": 27.7,
+            "groupIdx": 5
+          },
+          {
+            "finish": "11",
+            "name": "キャンドルマス",
+            "jockey": "北村友",
+            "popularity": 10,
+            "odds": 47,
+            "groupIdx": 5
+          }
+        ],
         "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "margin3": 1,
+        "_corner4": "1(2,8)(3,10)5(7,9)4,11-6"
       },
       {
         "name": "阪神9R 12/12",
@@ -1116,13 +2230,102 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "2:02.0",
+        "totalHorses": 11,
+        "totalGroups": 7,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "ガリアルダ",
+            "jockey": "北村友",
+            "popularity": 2,
+            "odds": 4.2,
+            "groupIdx": 1
+          },
+          {
+            "finish": "2",
+            "name": "メイショウジェード",
+            "jockey": "菱田",
+            "popularity": 3,
+            "odds": 5,
+            "groupIdx": 5
+          },
+          {
+            "finish": "3",
+            "name": "アーケントレイル",
+            "jockey": "坂井",
+            "popularity": 7,
+            "odds": 26.4,
+            "groupIdx": 3
+          },
+          {
+            "finish": "4",
+            "name": "アルデオリエンス",
+            "jockey": "幸",
+            "popularity": 6,
+            "odds": 9.5,
+            "groupIdx": 4
+          },
+          {
+            "finish": "5",
+            "name": "トロカアニマダ",
+            "jockey": "国分恭",
+            "popularity": 4,
+            "odds": 5.3,
+            "groupIdx": 7
+          },
+          {
+            "finish": "6",
+            "name": "マンナット",
+            "jockey": "川田",
+            "popularity": 5,
+            "odds": 6,
+            "groupIdx": 2
+          },
+          {
+            "finish": "7",
+            "name": "ロマノヴェリテ",
+            "jockey": "池添",
+            "popularity": 10,
+            "odds": 81,
+            "groupIdx": 5
+          },
+          {
+            "finish": "8",
+            "name": "ヒアカムズザサン",
+            "jockey": "田口",
+            "popularity": 11,
+            "odds": 121.8,
+            "groupIdx": 6
+          },
+          {
+            "finish": "9",
+            "name": "ドーンレーサー",
+            "jockey": "Ｍデム",
+            "popularity": 8,
+            "odds": 34.7,
+            "groupIdx": 3
+          },
+          {
+            "finish": "10",
+            "name": "ナオミガサイキョウ",
+            "jockey": "松若",
+            "popularity": 9,
+            "odds": 57,
+            "groupIdx": 4
+          },
+          {
+            "finish": "11",
+            "name": "フランソワーズ",
+            "jockey": "武豊",
+            "popularity": 1,
+            "odds": 3.9,
+            "groupIdx": 2
+          }
+        ],
+        "margin": 1,
+        "margin3": 2,
+        "_corner4": "11(9,8)(10,2)(7,6)(4,5)3,1"
       },
       {
         "name": "阪神10R 12/12",
@@ -1134,13 +2337,94 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "2:06.1",
+        "totalHorses": 10,
+        "totalGroups": 4,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "メイショウジンライ",
+            "jockey": "田口",
+            "popularity": 3,
+            "odds": 5.9,
+            "groupIdx": 2
+          },
+          {
+            "finish": "2",
+            "name": "セイントホース",
+            "jockey": "菱田",
+            "popularity": 2,
+            "odds": 4,
+            "groupIdx": 3
+          },
+          {
+            "finish": "3",
+            "name": "スターシップ",
+            "jockey": "松若",
+            "popularity": 5,
+            "odds": 9.9,
+            "groupIdx": 3
+          },
+          {
+            "finish": "4",
+            "name": "ロードソルスティス",
+            "jockey": "北村友",
+            "popularity": 4,
+            "odds": 6.4,
+            "groupIdx": 1
+          },
+          {
+            "finish": "5",
+            "name": "レッドボブ",
+            "jockey": "吉田隼",
+            "popularity": 7,
+            "odds": 18.2,
+            "groupIdx": 1
+          },
+          {
+            "finish": "6",
+            "name": "クロノスバレット",
+            "jockey": "坂井",
+            "popularity": 1,
+            "odds": 2.6,
+            "groupIdx": 3
+          },
+          {
+            "finish": "7",
+            "name": "ショーダンサー",
+            "jockey": "国分優",
+            "popularity": 6,
+            "odds": 17,
+            "groupIdx": 4
+          },
+          {
+            "finish": "8",
+            "name": "テンエースワン",
+            "jockey": "幸",
+            "popularity": 9,
+            "odds": 53.7,
+            "groupIdx": 2
+          },
+          {
+            "finish": "9",
+            "name": "サイモンゼスト",
+            "jockey": "Ｍデム",
+            "popularity": 8,
+            "odds": 18.6,
+            "groupIdx": 2
+          },
+          {
+            "finish": "10",
+            "name": "キングオブフジ",
+            "jockey": "角田和",
+            "popularity": 10,
+            "odds": 96.8,
+            "groupIdx": 4
+          }
+        ],
+        "margin": 3,
+        "margin3": 5,
+        "_corner4": "(*10,8)(2,4,9)(3,5,7)1=6"
       },
       {
         "name": "阪神11R 12/12",
@@ -1152,12 +2436,21 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
+        "winTime": "7",
+        "totalHorses": 1,
         "totalGroups": 0,
-        "horses": [],
+        "horses": [
+          {
+            "finish": "1",
+            "name": "ヤマニンサンパ",
+            "jockey": "池添",
+            "popularity": null,
+            "odds": null,
+            "groupIdx": null
+          }
+        ],
         "margin": null,
-        "margin3": null,
+        "margin3": 0,
         "_corner4": ""
       },
       {
@@ -1551,22 +2844,142 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "1",
-        "totalHorses": 1,
-        "totalGroups": 0,
+        "winTime": "1:34.0",
+        "totalHorses": 16,
+        "totalGroups": 10,
         "horses": [
           {
             "finish": "1",
             "name": "ペプチドヘドウィグ",
             "jockey": "松山",
-            "popularity": null,
-            "odds": null,
-            "groupIdx": null
+            "popularity": 1,
+            "odds": 3,
+            "groupIdx": 1
+          },
+          {
+            "finish": "2",
+            "name": "サウンドソーナイス",
+            "jockey": "▲河原田",
+            "popularity": 5,
+            "odds": 15.5,
+            "groupIdx": 1
+          },
+          {
+            "finish": "3",
+            "name": "オーケーファイター",
+            "jockey": "浜中",
+            "popularity": 7,
+            "odds": 38.5,
+            "groupIdx": 2
+          },
+          {
+            "finish": "4",
+            "name": "テラレガル",
+            "jockey": "横山典",
+            "popularity": 3,
+            "odds": 3.8,
+            "groupIdx": 4
+          },
+          {
+            "finish": "5",
+            "name": "ヴォルテックス",
+            "jockey": "☆田山",
+            "popularity": 6,
+            "odds": 20.8,
+            "groupIdx": 8
+          },
+          {
+            "finish": "6",
+            "name": "スターリーグロウ",
+            "jockey": "西村淳",
+            "popularity": 2,
+            "odds": 3.6,
+            "groupIdx": 4
+          },
+          {
+            "finish": "7",
+            "name": "シリアスドラマ",
+            "jockey": "キング",
+            "popularity": 4,
+            "odds": 4.8,
+            "groupIdx": 7
+          },
+          {
+            "finish": "8",
+            "name": "コスモエルバイト",
+            "jockey": "斎藤",
+            "popularity": 11,
+            "odds": 142.8,
+            "groupIdx": 6
+          },
+          {
+            "finish": "9",
+            "name": "マジュリス",
+            "jockey": "△柴田裕",
+            "popularity": 8,
+            "odds": 69.8,
+            "groupIdx": 8
+          },
+          {
+            "finish": "10",
+            "name": "モズプルスウルトラ",
+            "jockey": "吉村",
+            "popularity": 10,
+            "odds": 106.6,
+            "groupIdx": 3
+          },
+          {
+            "finish": "11",
+            "name": "ゲッパクフウセイ",
+            "jockey": "秋山稔",
+            "popularity": 14,
+            "odds": 537.5,
+            "groupIdx": 9
+          },
+          {
+            "finish": "12",
+            "name": "スーサンウィナー",
+            "jockey": "▲森田",
+            "popularity": 15,
+            "odds": 591.3,
+            "groupIdx": 8
+          },
+          {
+            "finish": "13",
+            "name": "エリーオオカン",
+            "jockey": "△石田",
+            "popularity": 16,
+            "odds": 699.3,
+            "groupIdx": 7
+          },
+          {
+            "finish": "14",
+            "name": "プッシュザボタン",
+            "jockey": "△石神道",
+            "popularity": 13,
+            "odds": 458,
+            "groupIdx": 10
+          },
+          {
+            "finish": "15",
+            "name": "ロイヤルガンモ",
+            "jockey": "菊沢",
+            "popularity": 12,
+            "odds": 251.5,
+            "groupIdx": 5
+          },
+          {
+            "finish": "16",
+            "name": "ウインマウルル",
+            "jockey": "◇永島",
+            "popularity": 9,
+            "odds": 92.7,
+            "groupIdx": 9
           }
         ],
-        "margin": null,
-        "margin3": 0,
-        "_corner4": ""
+        "margin": 5,
+        "margin3": 7.1,
+        "_corner4": "(*7,9)12,1(3,16)4,8(6,11)(5,10,13)(2,15)14"
       },
       {
         "name": "中京5R 12/12",
@@ -1578,13 +2991,102 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "2:02.7",
+        "totalHorses": 11,
+        "totalGroups": 8,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "ジャスティンモナコ",
+            "jockey": "ルメー",
+            "popularity": 1,
+            "odds": 2,
+            "groupIdx": 7
+          },
+          {
+            "finish": "2",
+            "name": "ベルノアール",
+            "jockey": "岩田望",
+            "popularity": 4,
+            "odds": 9.3,
+            "groupIdx": 5
+          },
+          {
+            "finish": "3",
+            "name": "ガブロ",
+            "jockey": "丸山",
+            "popularity": 9,
+            "odds": 37,
+            "groupIdx": 8
+          },
+          {
+            "finish": "4",
+            "name": "ダノンイグナイト",
+            "jockey": "西塚",
+            "popularity": 2,
+            "odds": 3.5,
+            "groupIdx": 4
+          },
+          {
+            "finish": "5",
+            "name": "プーティン",
+            "jockey": "高杉",
+            "popularity": 5,
+            "odds": 17.1,
+            "groupIdx": 1
+          },
+          {
+            "finish": "6",
+            "name": "ワタシシシュンキ",
+            "jockey": "☆田山",
+            "popularity": 10,
+            "odds": 63.7,
+            "groupIdx": 6
+          },
+          {
+            "finish": "7",
+            "name": "ダノンブルーバード",
+            "jockey": "松山",
+            "popularity": 3,
+            "odds": 6,
+            "groupIdx": 3
+          },
+          {
+            "finish": "8",
+            "name": "デックドアリア",
+            "jockey": "佐々木",
+            "popularity": 7,
+            "odds": 25.2,
+            "groupIdx": 2
+          },
+          {
+            "finish": "9",
+            "name": "ブリックノアール",
+            "jockey": "キング",
+            "popularity": 6,
+            "odds": 22.6,
+            "groupIdx": 6
+          },
+          {
+            "finish": "10",
+            "name": "ディアヴォレッツァ",
+            "jockey": "西村淳",
+            "popularity": 11,
+            "odds": 136.7,
+            "groupIdx": 7
+          },
+          {
+            "finish": "11",
+            "name": "ジキトウライ",
+            "jockey": "斎藤",
+            "popularity": 8,
+            "odds": 34.3,
+            "groupIdx": 2
+          }
+        ],
+        "margin": 1.1,
+        "margin3": 1.1,
+        "_corner4": "7(4,10)11,6,2(5,1)(8,3)9"
       },
       {
         "name": "中京6R 12/12",
@@ -1596,13 +3098,110 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "1:54.0",
+        "totalHorses": 12,
+        "totalGroups": 9,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "バレンシア",
+            "jockey": "西塚",
+            "popularity": 9,
+            "odds": 46.1,
+            "groupIdx": 1
+          },
+          {
+            "finish": "2",
+            "name": "クラテロス",
+            "jockey": "高杉",
+            "popularity": 6,
+            "odds": 13,
+            "groupIdx": 3
+          },
+          {
+            "finish": "3",
+            "name": "ガールズデイアウト",
+            "jockey": "岩田望",
+            "popularity": 1,
+            "odds": 2.5,
+            "groupIdx": 4
+          },
+          {
+            "finish": "4",
+            "name": "リアンクトワ",
+            "jockey": "△柴田裕",
+            "popularity": 4,
+            "odds": 7.8,
+            "groupIdx": 7
+          },
+          {
+            "finish": "5",
+            "name": "ブーケドグレイス",
+            "jockey": "丸田",
+            "popularity": 10,
+            "odds": 61.4,
+            "groupIdx": 6
+          },
+          {
+            "finish": "6",
+            "name": "プルーヴンウィナー",
+            "jockey": "キング",
+            "popularity": 2,
+            "odds": 4.4,
+            "groupIdx": 5
+          },
+          {
+            "finish": "7",
+            "name": "アーディアイリ",
+            "jockey": "小沢",
+            "popularity": 5,
+            "odds": 9.4,
+            "groupIdx": 6
+          },
+          {
+            "finish": "8",
+            "name": "オヤツノジカン",
+            "jockey": "斎藤",
+            "popularity": 7,
+            "odds": 21.9,
+            "groupIdx": 8
+          },
+          {
+            "finish": "9",
+            "name": "クラリティー",
+            "jockey": "▲河原田",
+            "popularity": 11,
+            "odds": 67.7,
+            "groupIdx": 7
+          },
+          {
+            "finish": "10",
+            "name": "ガーネットテソーロ",
+            "jockey": "佐々木",
+            "popularity": 3,
+            "odds": 5.5,
+            "groupIdx": 5
+          },
+          {
+            "finish": "11",
+            "name": "トゥインクルピカ",
+            "jockey": "横山和",
+            "popularity": 8,
+            "odds": 37.6,
+            "groupIdx": 9
+          },
+          {
+            "finish": "12",
+            "name": "アレーティア",
+            "jockey": "菊沢",
+            "popularity": 12,
+            "odds": 98.8,
+            "groupIdx": 2
+          }
+        ],
+        "margin": 2,
+        "margin3": 3.1,
+        "_corner4": "10,12,11,8(2,1)(7,5)(6,9)4,3"
       },
       {
         "name": "中京7R 12/12",
@@ -1614,13 +3213,158 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
+        "winTime": "1:08.6",
+        "totalHorses": 18,
+        "totalGroups": 10,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "マイケルバローズ",
+            "jockey": "岩田望",
+            "popularity": 2,
+            "odds": 6.6,
+            "groupIdx": 5
+          },
+          {
+            "finish": "2",
+            "name": "マテンロウカナロア",
+            "jockey": "富田",
+            "popularity": 7,
+            "odds": 16.3,
+            "groupIdx": 6
+          },
+          {
+            "finish": "3",
+            "name": "ヤマニンフェイエル",
+            "jockey": "西村淳",
+            "popularity": 6,
+            "odds": 14.9,
+            "groupIdx": 3
+          },
+          {
+            "finish": "4",
+            "name": "ホウオウザロイヤル",
+            "jockey": "キング",
+            "popularity": 1,
+            "odds": 2,
+            "groupIdx": 4
+          },
+          {
+            "finish": "5",
+            "name": "バレンタインビスタ",
+            "jockey": "ルメー",
+            "popularity": 5,
+            "odds": 11.7,
+            "groupIdx": 1
+          },
+          {
+            "finish": "6",
+            "name": "ペガサスノース",
+            "jockey": "鮫島駿",
+            "popularity": 3,
+            "odds": 7.1,
+            "groupIdx": 10
+          },
+          {
+            "finish": "7",
+            "name": "ビーム",
+            "jockey": "丸田",
+            "popularity": 14,
+            "odds": 113.4,
+            "groupIdx": 9
+          },
+          {
+            "finish": "8",
+            "name": "グランフィエルテ",
+            "jockey": "△柴田裕",
+            "popularity": 8,
+            "odds": 28.1,
+            "groupIdx": 6
+          },
+          {
+            "finish": "9",
+            "name": "シェーロドラート",
+            "jockey": "佐々木",
+            "popularity": 10,
+            "odds": 38.4,
+            "groupIdx": 5
+          },
+          {
+            "finish": "10",
+            "name": "リーデレクオーレ",
+            "jockey": "△石神道",
+            "popularity": 9,
+            "odds": 38.3,
+            "groupIdx": 3
+          },
+          {
+            "finish": "11",
+            "name": "グリームスター",
+            "jockey": "菊沢",
+            "popularity": 17,
+            "odds": 272.1,
+            "groupIdx": 7
+          },
+          {
+            "finish": "12",
+            "name": "ケイアイクウガ",
+            "jockey": "藤懸",
+            "popularity": 4,
+            "odds": 10.5,
+            "groupIdx": 10
+          },
+          {
+            "finish": "13",
+            "name": "シャンデヴィーニュ",
+            "jockey": "▲川端",
+            "popularity": 16,
+            "odds": 227.2,
+            "groupIdx": 7
+          },
+          {
+            "finish": "14",
+            "name": "アースグレーザー",
+            "jockey": "秋山稔",
+            "popularity": 15,
+            "odds": 206.4,
+            "groupIdx": 7
+          },
+          {
+            "finish": "15",
+            "name": "ダブルチャレンジ",
+            "jockey": "長岡",
+            "popularity": 12,
+            "odds": 73.6,
+            "groupIdx": 9
+          },
+          {
+            "finish": "16",
+            "name": "カモメガトンダ",
+            "jockey": "小沢",
+            "popularity": 11,
+            "odds": 51.7,
+            "groupIdx": 5
+          },
+          {
+            "finish": "17",
+            "name": "コマチチャン",
+            "jockey": "酒井",
+            "popularity": 18,
+            "odds": 276.9,
+            "groupIdx": 8
+          },
+          {
+            "finish": "18",
+            "name": "アーサーズウェイン",
+            "jockey": "斎藤",
+            "popularity": 13,
+            "odds": 83.8,
+            "groupIdx": 6
+          }
+        ],
         "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "margin3": 0,
+        "_corner4": "9-(8,10)11(4,5,6)(12,13,16)(2,3,7)15(1,17)(18,14)"
       },
       {
         "name": "中京8R 12/12",
@@ -1632,13 +3376,62 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "1:21.2",
+        "totalHorses": 6,
+        "totalGroups": 4,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "ピクシーブラスト",
+            "jockey": "菊沢",
+            "popularity": 2,
+            "odds": 3.7,
+            "groupIdx": 3
+          },
+          {
+            "finish": "2",
+            "name": "シャドウアリア",
+            "jockey": "佐々木",
+            "popularity": 3,
+            "odds": 6.1,
+            "groupIdx": 4
+          },
+          {
+            "finish": "3",
+            "name": "セイウンリリーナ",
+            "jockey": "田山",
+            "popularity": 6,
+            "odds": 19.2,
+            "groupIdx": 1
+          },
+          {
+            "finish": "4",
+            "name": "ビンチャリ",
+            "jockey": "吉村",
+            "popularity": 5,
+            "odds": 19.1,
+            "groupIdx": 3
+          },
+          {
+            "finish": "5",
+            "name": "ジャヤ",
+            "jockey": "キング",
+            "popularity": 4,
+            "odds": 14.4,
+            "groupIdx": 3
+          },
+          {
+            "finish": "6",
+            "name": "ルージュセレーノ",
+            "jockey": "岩田望",
+            "popularity": 1,
+            "odds": 1.5,
+            "groupIdx": 2
+          }
+        ],
+        "margin": 2.1,
+        "margin3": 2.1,
+        "_corner4": "2,3(4,6,5)71"
       },
       {
         "name": "中京9R 12/12",
@@ -1650,13 +3443,102 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "2:01.0",
+        "totalHorses": 11,
+        "totalGroups": 8,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "ポップアップ",
+            "jockey": "▲河原田",
+            "popularity": 1,
+            "odds": 3,
+            "groupIdx": 1
+          },
+          {
+            "finish": "2",
+            "name": "テイエムスターラン",
+            "jockey": "△柴田裕",
+            "popularity": 4,
+            "odds": 7.3,
+            "groupIdx": 2
+          },
+          {
+            "finish": "3",
+            "name": "ラテライト",
+            "jockey": "西村淳",
+            "popularity": 6,
+            "odds": 9.5,
+            "groupIdx": 1
+          },
+          {
+            "finish": "4",
+            "name": "ステイアンビシャス",
+            "jockey": "佐々木",
+            "popularity": 5,
+            "odds": 9,
+            "groupIdx": 5
+          },
+          {
+            "finish": "5",
+            "name": "トーアケルキラ",
+            "jockey": "△石田",
+            "popularity": 9,
+            "odds": 48.2,
+            "groupIdx": 4
+          },
+          {
+            "finish": "6",
+            "name": "ブリオメンテ",
+            "jockey": "吉村",
+            "popularity": 2,
+            "odds": 4.4,
+            "groupIdx": 1
+          },
+          {
+            "finish": "7",
+            "name": "エクセルクラウン",
+            "jockey": "菊沢",
+            "popularity": 8,
+            "odds": 32.2,
+            "groupIdx": 4
+          },
+          {
+            "finish": "8",
+            "name": "チェイスザウィンド",
+            "jockey": "▲水沼",
+            "popularity": 10,
+            "odds": 99.2,
+            "groupIdx": 8
+          },
+          {
+            "finish": "9",
+            "name": "パワポケグッド",
+            "jockey": "秋山稔",
+            "popularity": 11,
+            "odds": 287.2,
+            "groupIdx": 6
+          },
+          {
+            "finish": "10",
+            "name": "アラビアンドリーム",
+            "jockey": "小沢",
+            "popularity": 3,
+            "odds": 5.4,
+            "groupIdx": 3
+          },
+          {
+            "finish": "11",
+            "name": "ダノンオブアイデア",
+            "jockey": "キング",
+            "popularity": 7,
+            "odds": 10.4,
+            "groupIdx": 3
+          }
+        ],
+        "margin": 5,
+        "margin3": 5,
+        "_corner4": "(*3,4,10)6(2,1)(11,12)9,5-78"
       },
       {
         "name": "中京10R 12/12",
@@ -1668,13 +3550,118 @@
         "courseType": null,
         "weather": null,
         "kaisaiDay": 3,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "2:11.8",
+        "totalHorses": 13,
+        "totalGroups": 9,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "ロイドウェバー",
+            "jockey": "松山",
+            "popularity": 1,
+            "odds": 2.7,
+            "groupIdx": 7
+          },
+          {
+            "finish": "2",
+            "name": "エリプティクカーブ",
+            "jockey": "横山和",
+            "popularity": 2,
+            "odds": 3.9,
+            "groupIdx": 4
+          },
+          {
+            "finish": "3",
+            "name": "マイネルアズーロ",
+            "jockey": "キング",
+            "popularity": 7,
+            "odds": 18.1,
+            "groupIdx": 9
+          },
+          {
+            "finish": "4",
+            "name": "アロマフェリス",
+            "jockey": "西村淳",
+            "popularity": 6,
+            "odds": 12.9,
+            "groupIdx": 4
+          },
+          {
+            "finish": "5",
+            "name": "セナスタイル",
+            "jockey": "岩田望",
+            "popularity": 3,
+            "odds": 5.6,
+            "groupIdx": 6
+          },
+          {
+            "finish": "6",
+            "name": "ホウオウタイタン",
+            "jockey": "佐々木",
+            "popularity": 5,
+            "odds": 11.5,
+            "groupIdx": 5
+          },
+          {
+            "finish": "7",
+            "name": "プレイザリード",
+            "jockey": "鮫島克",
+            "popularity": 4,
+            "odds": 7.4,
+            "groupIdx": 1
+          },
+          {
+            "finish": "8",
+            "name": "マイネルマスター",
+            "jockey": "菊沢",
+            "popularity": 11,
+            "odds": 141.2,
+            "groupIdx": 5
+          },
+          {
+            "finish": "9",
+            "name": "ビップヴォルフ",
+            "jockey": "田山",
+            "popularity": 9,
+            "odds": 43.5,
+            "groupIdx": 8
+          },
+          {
+            "finish": "10",
+            "name": "メイショウアイル",
+            "jockey": "吉村",
+            "popularity": 8,
+            "odds": 22.1,
+            "groupIdx": 6
+          },
+          {
+            "finish": "11",
+            "name": "ロゼル",
+            "jockey": "高杉",
+            "popularity": 12,
+            "odds": 177.4,
+            "groupIdx": 3
+          },
+          {
+            "finish": "12",
+            "name": "テルヒコウ",
+            "jockey": "小沢",
+            "popularity": 10,
+            "odds": 49.1,
+            "groupIdx": 2
+          },
+          {
+            "finish": "13",
+            "name": "ジェットブレード",
+            "jockey": "西塚",
+            "popularity": 13,
+            "odds": 338.6,
+            "groupIdx": 3
+          }
+        ],
+        "margin": 3,
+        "margin3": 3,
+        "_corner4": "13,12(4,6)(3,8)(1,10)(2,7)11,5,9"
       },
       {
         "name": "中京11R 12/12",
@@ -1724,13 +3711,94 @@
         "courseType": null,
         "weather": "晴",
         "kaisaiDay": null,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
+        "winTime": "1:28.6",
+        "totalHorses": 10,
+        "totalGroups": 8,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "カバチタレ",
+            "jockey": "☆阿部基嗣",
+            "popularity": 7,
+            "odds": 17.1,
+            "groupIdx": 1
+          },
+          {
+            "finish": "2",
+            "name": "インプレッション",
+            "jockey": "濱尚美",
+            "popularity": 2,
+            "odds": 4.1,
+            "groupIdx": 3
+          },
+          {
+            "finish": "3",
+            "name": "エスケーガーネット",
+            "jockey": "☆近藤翔月",
+            "popularity": 3,
+            "odds": 5.7,
+            "groupIdx": 4
+          },
+          {
+            "finish": "4",
+            "name": "レディニキータ",
+            "jockey": "加藤翔馬",
+            "popularity": 4,
+            "odds": 7,
+            "groupIdx": 2
+          },
+          {
+            "finish": "5",
+            "name": "インザマネー",
+            "jockey": "岡遼太郎",
+            "popularity": 6,
+            "odds": 7.6,
+            "groupIdx": 8
+          },
+          {
+            "finish": "6",
+            "name": "ダイナヴェール",
+            "jockey": "上田将司",
+            "popularity": 10,
+            "odds": 28.1,
+            "groupIdx": 5
+          },
+          {
+            "finish": "7",
+            "name": "ヤマシュウ",
+            "jockey": "多田羅誠",
+            "popularity": 5,
+            "odds": 7.1,
+            "groupIdx": 2
+          },
+          {
+            "finish": "8",
+            "name": "シシマル",
+            "jockey": "山崎雅由",
+            "popularity": 8,
+            "odds": 24.1,
+            "groupIdx": 7
+          },
+          {
+            "finish": "9",
+            "name": "サウスワン",
+            "jockey": "城野慈尚",
+            "popularity": 9,
+            "odds": 25.3,
+            "groupIdx": 6
+          },
+          {
+            "finish": "10",
+            "name": "バリサンダー",
+            "jockey": "井上瑛太",
+            "popularity": 1,
+            "odds": 4,
+            "groupIdx": 6
+          }
+        ],
         "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "margin3": 2.1,
+        "_corner4": "1,(7,8),9,3,5,(10,6),2,4"
       },
       {
         "name": "高知2R 12/12",
@@ -1942,13 +4010,94 @@
         "courseType": null,
         "weather": "晴",
         "kaisaiDay": null,
-        "winTime": "",
-        "totalHorses": 0,
-        "totalGroups": 0,
-        "horses": [],
-        "margin": null,
-        "margin3": null,
-        "_corner4": ""
+        "winTime": "0:56.1",
+        "totalHorses": 10,
+        "totalGroups": 15,
+        "horses": [
+          {
+            "finish": "1",
+            "name": "コメットテソーロ",
+            "jockey": "加茂飛翔",
+            "popularity": 1,
+            "odds": 1.2,
+            "groupIdx": 2
+          },
+          {
+            "finish": "2",
+            "name": "リリカルドール",
+            "jockey": "中山蓮王",
+            "popularity": 4,
+            "odds": 11.5,
+            "groupIdx": 1
+          },
+          {
+            "finish": "3",
+            "name": "プレアサンダー",
+            "jockey": "金山昇馬",
+            "popularity": 5,
+            "odds": 22.9,
+            "groupIdx": 4
+          },
+          {
+            "finish": "4",
+            "name": "チョコ",
+            "jockey": "出水拓人",
+            "popularity": 2,
+            "odds": 6.1,
+            "groupIdx": 3
+          },
+          {
+            "finish": "5",
+            "name": "カシノスアレス",
+            "jockey": "青海大樹",
+            "popularity": 7,
+            "odds": 69.1,
+            "groupIdx": 8
+          },
+          {
+            "finish": "6",
+            "name": "レディボンボン",
+            "jockey": "石川慎将",
+            "popularity": 3,
+            "odds": 9.7,
+            "groupIdx": 6
+          },
+          {
+            "finish": "7",
+            "name": "キセキノキセキ",
+            "jockey": "永野猛蔵",
+            "popularity": 6,
+            "odds": 39.6,
+            "groupIdx": 10
+          },
+          {
+            "finish": "8",
+            "name": "アルレルト",
+            "jockey": "☆林悠翔",
+            "popularity": 10,
+            "odds": 215.5,
+            "groupIdx": 12
+          },
+          {
+            "finish": "9",
+            "name": "ムーンパスフラワー",
+            "jockey": "川島拓",
+            "popularity": 9,
+            "odds": 152.6,
+            "groupIdx": 14
+          },
+          {
+            "finish": "10",
+            "name": "ハナイキブンブン",
+            "jockey": "長谷川蓮",
+            "popularity": 8,
+            "odds": 148.5,
+            "groupIdx": 15
+          }
+        ],
+        "margin": 7,
+        "margin3": 8,
+        "_corner4": "2,4,1,3-5-6-10-8-9,7"
       },
       {
         "name": "佐賀2R 12/12",

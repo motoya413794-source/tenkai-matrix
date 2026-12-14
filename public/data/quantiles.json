@@ -1,9 +1,18 @@
 {
+  "水沢": {
+    "q1": 0.7142857142857143,
+    "q3": 1,
+    "median": 0.8571428571428571,
+    "sampleSize": 392,
+    "reliable": true,
+    "source": "nar_pool",
+    "ownSampleSize": 6
+  },
   "金沢": {
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 388,
+    "sampleSize": 392,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 24
@@ -32,20 +41,11 @@
     "reliable": true,
     "source": "own"
   },
-  "水沢": {
-    "q1": 0.7142857142857143,
-    "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 388,
-    "reliable": true,
-    "source": "nar_pool",
-    "ownSampleSize": 2
-  },
   "大井": {
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 388,
+    "sampleSize": 392,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 19
@@ -62,7 +62,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 388,
+    "sampleSize": 392,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 22
@@ -71,7 +71,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 388,
+    "sampleSize": 392,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 29
@@ -104,7 +104,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 388,
+    "sampleSize": 392,
     "reliable": true,
     "source": "pool"
   },
@@ -120,6 +120,6 @@
     "periodStart": "2026-10-14",
     "periodEnd": "2026-12-14",
     "months": 2,
-    "generatedAt": "2026-12-14T01:12:46.083Z"
+    "generatedAt": "2026-12-14T04:08:43.939Z"
   }
 }

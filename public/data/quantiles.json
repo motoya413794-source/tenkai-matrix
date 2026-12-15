@@ -3,34 +3,33 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 370,
+    "sampleSize": 385,
     "reliable": true,
     "source": "nar_pool",
-    "ownSampleSize": 13
+    "ownSampleSize": 15
   },
   "川崎": {
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 370,
+    "sampleSize": 385,
     "reliable": true,
     "source": "nar_pool",
-    "ownSampleSize": 24
+    "ownSampleSize": 28
   },
   "金沢": {
-    "q1": 0.7142857142857143,
+    "q1": 0.75,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 370,
+    "sampleSize": 33,
     "reliable": true,
-    "source": "nar_pool",
-    "ownSampleSize": 27
+    "source": "own"
   },
   "笠松": {
-    "q1": 0.7767857142857143,
+    "q1": 0.8571428571428571,
     "q3": 1,
     "median": 1,
-    "sampleSize": 42,
+    "sampleSize": 45,
     "reliable": true,
     "source": "own"
   },
@@ -46,7 +45,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 370,
+    "sampleSize": 385,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 24
@@ -63,7 +62,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 370,
+    "sampleSize": 385,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 19
@@ -72,7 +71,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 370,
+    "sampleSize": 385,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 22
@@ -81,7 +80,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 370,
+    "sampleSize": 385,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 29
@@ -106,7 +105,7 @@
     "q1": 0.7142857142857143,
     "q3": 1,
     "median": 0.8571428571428571,
-    "sampleSize": 370,
+    "sampleSize": 385,
     "reliable": true,
     "source": "pool"
   },
@@ -122,6 +121,6 @@
     "periodStart": "2026-10-15",
     "periodEnd": "2026-12-15",
     "months": 2,
-    "generatedAt": "2026-12-15T06:53:46.807Z"
+    "generatedAt": "2026-12-15T10:34:01.983Z"
   }
 }

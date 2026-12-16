@@ -1,0 +1,4809 @@
+{
+  "date": "2026-12-17",
+  "dateDisplay": "12/17",
+  "generatedAt": "2026-12-16T05:30:28.020Z",
+  "venues": {
+    "川崎": {
+      "biasByCourse": {
+        "ダート": {
+          "bias": "front",
+          "source": "recent",
+          "daysUsed": 5,
+          "counts": {
+            "front": 2.75,
+            "flat": 0.35,
+            "diff": 2.2
+          }
+        }
+      },
+      "races": [
+        {
+          "race": {
+            "name": "川崎1R 12/17",
+            "raceName": "C2七",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "ティンガティンガ",
+                "jockey": "中越琉世",
+                "popularity": 12
+              },
+              {
+                "num": "2",
+                "name": "セクレトウェポン",
+                "jockey": "新原周馬",
+                "popularity": 2
+              },
+              {
+                "num": "3",
+                "name": "ブルーラジカル",
+                "jockey": "和田譲治",
+                "popularity": 1
+              },
+              {
+                "num": "4",
+                "name": "クリップクロップ",
+                "jockey": "櫻井光輔",
+                "popularity": 5
+              },
+              {
+                "num": "5",
+                "name": "ホーススピリット",
+                "jockey": "岡村裕基",
+                "popularity": 7
+              },
+              {
+                "num": "6",
+                "name": "ヒデガミティアラ",
+                "jockey": "野畑凌",
+                "popularity": 4
+              },
+              {
+                "num": "7",
+                "name": "ザムト",
+                "jockey": "増田充宏",
+                "popularity": 8
+              },
+              {
+                "num": "8",
+                "name": "ミュークティアラ",
+                "jockey": "伊藤裕人",
+                "popularity": 11
+              },
+              {
+                "num": "9",
+                "name": "フォレバーアイヤ",
+                "jockey": "中山遥人",
+                "popularity": 9
+              },
+              {
+                "num": "10",
+                "name": "マサノプレジオーソ",
+                "jockey": "木間塚龍",
+                "popularity": 6
+              },
+              {
+                "num": "11",
+                "name": "オトメノネガイ",
+                "jockey": "神尾香澄",
+                "popularity": 10
+              },
+              {
+                "num": "12",
+                "name": "フェアリーキャット",
+                "jockey": "池谷匠翔",
+                "popularity": 3
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 2.75,
+              "flat": 0.35,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "2",
+              "name": "セクレトウェポン",
+              "jockey": "新原周馬",
+              "popularity": 2,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-11",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-18",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-07",
+                  "venue": "川崎",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-10-16",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "name": "ブルーラジカル",
+              "jockey": "和田譲治",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-08-20",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-11",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-15",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "4",
+              "name": "クリップクロップ",
+              "jockey": "櫻井光輔",
+              "popularity": 5,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-09-11",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-16",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "6",
+              "name": "ヒデガミティアラ",
+              "jockey": "野畑凌",
+              "popularity": 4,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-07-04",
+                  "venue": "小倉",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-07-19",
+                  "venue": "小倉",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-08-21",
+                  "venue": "名古屋",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-03",
+                  "venue": "名古屋",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-16",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "12",
+              "name": "フェアリーキャット",
+              "jockey": "池谷匠翔",
+              "popularity": 3,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-30",
+                  "venue": "東京",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-01",
+                  "venue": "札幌",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-08-15",
+                  "venue": "札幌",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "川崎2R 12/17",
+            "raceName": "はくたか賞(2歳)",
+            "course": "ダート",
+            "distance": 900,
+            "horses": [
+              {
+                "num": "1",
+                "name": "エポナシャンス",
+                "jockey": "池谷匠翔",
+                "popularity": 5
+              },
+              {
+                "num": "2",
+                "name": "チークアイ",
+                "jockey": "加藤雄真",
+                "popularity": 7
+              },
+              {
+                "num": "3",
+                "name": "マルサンシクスティ",
+                "jockey": "佐野遥久",
+                "popularity": 2
+              },
+              {
+                "num": "4",
+                "name": "ピースオブノース",
+                "jockey": "野畑凌",
+                "popularity": 1
+              },
+              {
+                "num": "5",
+                "name": "モンゲーコール",
+                "jockey": "田中涼",
+                "popularity": 6
+              },
+              {
+                "num": "6",
+                "name": "エニーネ",
+                "jockey": "古岡勇樹",
+                "popularity": 3
+              },
+              {
+                "num": "7",
+                "name": "フィリアス",
+                "jockey": "木間塚龍",
+                "popularity": 4
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 2.75,
+              "flat": 0.35,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "4",
+              "name": "ピースオブノース",
+              "jockey": "野畑凌",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-08-13",
+                  "venue": "門別",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-09-10",
+                  "venue": "門別",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-22",
+                  "venue": "門別",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-10-20",
+                  "venue": "門別",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "川崎4R 12/17",
+            "raceName": "カンパネッロ賞(3歳)",
+            "course": "ダート",
+            "distance": 900,
+            "horses": [
+              {
+                "num": "1",
+                "name": "キサラフラッシュ",
+                "jockey": "中山遥人",
+                "popularity": 10
+              },
+              {
+                "num": "2",
+                "name": "メロウアイズテオ",
+                "jockey": "岡村裕基",
+                "popularity": 11
+              },
+              {
+                "num": "3",
+                "name": "シェブロンウーマン",
+                "jockey": "伊藤裕人",
+                "popularity": 9
+              },
+              {
+                "num": "4",
+                "name": "メーレスブリーゼ",
+                "jockey": "本田紀忠",
+                "popularity": 8
+              },
+              {
+                "num": "5",
+                "name": "シアワセカプチーノ",
+                "jockey": "増田充宏",
+                "popularity": 3
+              },
+              {
+                "num": "6",
+                "name": "ドンレミラピュセル",
+                "jockey": "笹川翼",
+                "popularity": 1
+              },
+              {
+                "num": "7",
+                "name": "パッションマーレ",
+                "jockey": "加藤雄真",
+                "popularity": 5
+              },
+              {
+                "num": "8",
+                "name": "マッドチェイサー",
+                "jockey": "佐野遥久",
+                "popularity": 6
+              },
+              {
+                "num": "9",
+                "name": "スカイハピネス",
+                "jockey": "新原周馬",
+                "popularity": 4
+              },
+              {
+                "num": "10",
+                "name": "シュクルリー",
+                "jockey": "野畑凌",
+                "popularity": 2
+              },
+              {
+                "num": "11",
+                "name": "ラップサイディング",
+                "jockey": "櫻井光輔",
+                "popularity": 7
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 2.75,
+              "flat": 0.35,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "5",
+              "name": "シアワセカプチーノ",
+              "jockey": "増田充宏",
+              "popularity": 3,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-08-19",
+                  "venue": "門別",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-09",
+                  "venue": "門別",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "7",
+              "name": "パッションマーレ",
+              "jockey": "加藤雄真",
+              "popularity": 5,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-06-02",
+                  "venue": "名古屋",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-01",
+                  "venue": "名古屋",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-30",
+                  "venue": "名古屋",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-09-04",
+                  "venue": "名古屋",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-15",
+                  "venue": "川崎",
+                  "style": "chutan"
+                }
+              ]
+            },
+            {
+              "num": "9",
+              "name": "スカイハピネス",
+              "jockey": "新原周馬",
+              "popularity": 4,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-20",
+                  "venue": "大井",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-08",
+                  "venue": "大井",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-29",
+                  "venue": "大井",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-20",
+                  "venue": "大井",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-12",
+                  "venue": "大井",
+                  "style": "chutan"
+                }
+              ]
+            },
+            {
+              "num": "11",
+              "name": "ラップサイディング",
+              "jockey": "櫻井光輔",
+              "popularity": 7,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-06-19",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "川崎5R 12/17",
+            "raceName": "猩々木賞(C1)",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "スマートラスター",
+                "jockey": "和田譲治",
+                "popularity": 5
+              },
+              {
+                "num": "2",
+                "name": "ルージュアマリア",
+                "jockey": "町田直希",
+                "popularity": 10
+              },
+              {
+                "num": "3",
+                "name": "ノーブルウィスパー",
+                "jockey": "岡村裕基",
+                "popularity": 9
+              },
+              {
+                "num": "4",
+                "name": "ゴットランド",
+                "jockey": "野畑凌",
+                "popularity": 2
+              },
+              {
+                "num": "5",
+                "name": "ブラックトルマリン",
+                "jockey": "矢野貴之",
+                "popularity": 3
+              },
+              {
+                "num": "6",
+                "name": "リコーターター",
+                "jockey": "西啓太",
+                "popularity": 7
+              },
+              {
+                "num": "7",
+                "name": "モコモコ",
+                "jockey": "佐野遥久",
+                "popularity": 1
+              },
+              {
+                "num": "8",
+                "name": "ブリッツアロング",
+                "jockey": "小野楓馬",
+                "popularity": 8
+              },
+              {
+                "num": "9",
+                "name": "ライヴペッパー",
+                "jockey": "藤本現暉",
+                "popularity": 11
+              },
+              {
+                "num": "10",
+                "name": "マッセダムール",
+                "jockey": "御神本訓",
+                "popularity": 4
+              },
+              {
+                "num": "11",
+                "name": "アマモト",
+                "jockey": "古岡勇樹",
+                "popularity": 6
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 2.75,
+              "flat": 0.35,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "7",
+              "name": "モコモコ",
+              "jockey": "佐野遥久",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-08-18",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "10",
+              "name": "マッセダムール",
+              "jockey": "御神本訓",
+              "popularity": 4,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-07-09",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-30",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-18",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-09",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-15",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "川崎6R 12/17",
+            "raceName": "YJSファイナルラウンド川崎 第1戦(C2)",
+            "course": "ダート",
+            "distance": 1500,
+            "horses": [
+              {
+                "num": "1",
+                "name": "スーパーアイシー",
+                "jockey": "柴田裕一",
+                "popularity": 4
+              },
+              {
+                "num": "2",
+                "name": "コックリサン",
+                "jockey": "長谷川蓮",
+                "popularity": 7
+              },
+              {
+                "num": "3",
+                "name": "スナオナキモチ",
+                "jockey": "長浜鴻緒",
+                "popularity": 8
+              },
+              {
+                "num": "4",
+                "name": "アメリカンサンデー",
+                "jockey": "高橋優",
+                "popularity": 9
+              },
+              {
+                "num": "5",
+                "name": "インフェルレーヴ",
+                "jockey": "水沼元輝",
+                "popularity": 2
+              },
+              {
+                "num": "6",
+                "name": "フェイスカワサキ",
+                "jockey": "新庄海誠",
+                "popularity": 6
+              },
+              {
+                "num": "7",
+                "name": "クリノフローレンス",
+                "jockey": "松本一心",
+                "popularity": 1
+              },
+              {
+                "num": "8",
+                "name": "チーフルガール",
+                "jockey": "石神深道",
+                "popularity": 3
+              },
+              {
+                "num": "9",
+                "name": "モメン",
+                "jockey": "河原田菜",
+                "popularity": 5
+              },
+              {
+                "num": "10",
+                "name": "レイニングキング",
+                "jockey": "加藤雄真",
+                "popularity": 10
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 2.75,
+              "flat": 0.35,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "6",
+              "name": "フェイスカワサキ",
+              "jockey": "新庄海誠",
+              "popularity": 6,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-08-02",
+                  "venue": "船橋",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "8",
+              "name": "チーフルガール",
+              "jockey": "石神深道",
+              "popularity": 3,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-27",
+                  "venue": "浦和",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-06-04",
+                  "venue": "船橋",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-29",
+                  "venue": "船橋",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-05",
+                  "venue": "船橋",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-22",
+                  "venue": "浦和",
+                  "style": "chutan"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "川崎7R 12/17",
+            "raceName": "柊賞(C1)",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "ルージュフィーリア",
+                "jockey": "野畑凌",
+                "popularity": 2
+              },
+              {
+                "num": "2",
+                "name": "ゼンソレイユ",
+                "jockey": "椿聡太",
+                "popularity": 7
+              },
+              {
+                "num": "3",
+                "name": "ユイアングレイス",
+                "jockey": "池谷匠翔",
+                "popularity": 6
+              },
+              {
+                "num": "4",
+                "name": "アーサ",
+                "jockey": "新原周馬",
+                "popularity": 9
+              },
+              {
+                "num": "5",
+                "name": "ギフテッドクィーン",
+                "jockey": "増田充宏",
+                "popularity": 1
+              },
+              {
+                "num": "6",
+                "name": "スーパーロゴ",
+                "jockey": "臼井健太",
+                "popularity": 10
+              },
+              {
+                "num": "7",
+                "name": "クレバス",
+                "jockey": "神尾香澄",
+                "popularity": 8
+              },
+              {
+                "num": "8",
+                "name": "パワポケウイング",
+                "jockey": "古岡勇樹",
+                "popularity": 3
+              },
+              {
+                "num": "9",
+                "name": "ウワサノアノコ",
+                "jockey": "櫻井光輔",
+                "popularity": 5
+              },
+              {
+                "num": "10",
+                "name": "ササキントモゴロウ",
+                "jockey": "町田直希",
+                "popularity": 4
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 2.75,
+              "flat": 0.35,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "1",
+              "name": "ルージュフィーリア",
+              "jockey": "野畑凌",
+              "popularity": 2,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-07-04",
+                  "venue": "函館",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-12",
+                  "venue": "函館",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-09",
+                  "venue": "新潟",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-06",
+                  "venue": "札幌",
+                  "style": "chutan"
+                }
+              ]
+            },
+            {
+              "num": "9",
+              "name": "ウワサノアノコ",
+              "jockey": "櫻井光輔",
+              "popularity": 5,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-21",
+                  "venue": "浦和",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-15",
+                  "venue": "川崎",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-06-19",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-08",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-27",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "川崎8R 12/17",
+            "raceName": "YJSファイナルラウンド川崎 第2戦(C2)",
+            "course": "ダート",
+            "distance": 1500,
+            "horses": [
+              {
+                "num": "1",
+                "name": "ヘヴンリーゴール",
+                "jockey": "加藤雄真",
+                "popularity": 10
+              },
+              {
+                "num": "2",
+                "name": "マロンルピナス",
+                "jockey": "大久保友",
+                "popularity": 4
+              },
+              {
+                "num": "3",
+                "name": "ベルレオーネ",
+                "jockey": "遠藤汰月",
+                "popularity": 7
+              },
+              {
+                "num": "4",
+                "name": "カレンメラメーラ",
+                "jockey": "長浜鴻緒",
+                "popularity": 6
+              },
+              {
+                "num": "5",
+                "name": "アイビージーニー",
+                "jockey": "藤田凌駕",
+                "popularity": 2
+              },
+              {
+                "num": "6",
+                "name": "カルカンサン",
+                "jockey": "長谷川蓮",
+                "popularity": 5
+              },
+              {
+                "num": "7",
+                "name": "シナノフラッシュ",
+                "jockey": "田山旺佑",
+                "popularity": 8
+              },
+              {
+                "num": "8",
+                "name": "サラサダンディー",
+                "jockey": "中山遥人",
+                "popularity": 1
+              },
+              {
+                "num": "9",
+                "name": "イッツオンリーラブ",
+                "jockey": "河原田菜",
+                "popularity": 3
+              },
+              {
+                "num": "10",
+                "name": "モナークスラッガー",
+                "jockey": "近藤翔月",
+                "popularity": 11
+              },
+              {
+                "num": "11",
+                "name": "ショックザワールド",
+                "jockey": "石神深道",
+                "popularity": 9
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 2.75,
+              "flat": 0.35,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "1",
+              "name": "ヘヴンリーゴール",
+              "jockey": "加藤雄真",
+              "popularity": 10,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-07-06",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-29",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-19",
+                  "venue": "川崎",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-09-08",
+                  "venue": "川崎",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-10-15",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "name": "ベルレオーネ",
+              "jockey": "遠藤汰月",
+              "popularity": 7,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-06",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-30",
+                  "venue": "川崎",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-08-18",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "9",
+              "name": "イッツオンリーラブ",
+              "jockey": "河原田菜",
+              "popularity": 3,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-07-13",
+                  "venue": "盛岡",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-07-26",
+                  "venue": "盛岡",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-10",
+                  "venue": "盛岡",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-25",
+                  "venue": "浦和",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-10-23",
+                  "venue": "浦和",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "11",
+              "name": "ショックザワールド",
+              "jockey": "石神深道",
+              "popularity": 9,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-28",
+                  "venue": "浦和",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-06-16",
+                  "venue": "川崎",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-07-10",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-27",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-18",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "川崎9R 12/17",
+            "raceName": "シャイニングドリーム賞(2歳) OP",
+            "course": "ダート",
+            "distance": 1600,
+            "horses": [
+              {
+                "num": "1",
+                "name": "グレートエスケープ",
+                "jockey": "本田正重",
+                "popularity": 6
+              },
+              {
+                "num": "2",
+                "name": "イッツマイソウル",
+                "jockey": "岡村健司",
+                "popularity": 7
+              },
+              {
+                "num": "3",
+                "name": "ラモンパンサー",
+                "jockey": "木間塚龍",
+                "popularity": 4
+              },
+              {
+                "num": "4",
+                "name": "セブンソード",
+                "jockey": "佐野遥久",
+                "popularity": 3
+              },
+              {
+                "num": "5",
+                "name": "ムリムリカタツムリ",
+                "jockey": "笹川翼",
+                "popularity": 5
+              },
+              {
+                "num": "6",
+                "name": "ソラニネガイヲ",
+                "jockey": "櫻井光輔",
+                "popularity": 2
+              },
+              {
+                "num": "7",
+                "name": "ツブアン",
+                "jockey": "野畑凌",
+                "popularity": 1
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 2.75,
+              "flat": 0.35,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "2",
+              "name": "イッツマイソウル",
+              "jockey": "岡村健司",
+              "popularity": 7,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-15",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-29",
+                  "venue": "船橋",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-07-06",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "5",
+              "name": "ムリムリカタツムリ",
+              "jockey": "笹川翼",
+              "popularity": 5,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-07-31",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-18",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-11",
+                  "venue": "川崎",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-10-14",
+                  "venue": "川崎",
+                  "style": "chutan"
+                }
+              ]
+            },
+            {
+              "num": "7",
+              "name": "ツブアン",
+              "jockey": "野畑凌",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-09-10",
+                  "venue": "門別",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "川崎10R 12/17",
+            "raceName": "YJSファイナルラウンド川崎 第3戦(C2)",
+            "course": "ダート",
+            "distance": 1500,
+            "horses": [
+              {
+                "num": "1",
+                "name": "ドーサンドーサン",
+                "jockey": "松本一心",
+                "popularity": 4
+              },
+              {
+                "num": "2",
+                "name": "フライエフェクト",
+                "jockey": "高橋優",
+                "popularity": 11
+              },
+              {
+                "num": "3",
+                "name": "ルゼンチ",
+                "jockey": "新庄海誠",
+                "popularity": 7
+              },
+              {
+                "num": "4",
+                "name": "バオシェテンシ",
+                "jockey": "遠藤汰月",
+                "popularity": 5
+              },
+              {
+                "num": "5",
+                "name": "ゴーゴーマンゴー",
+                "jockey": "柴田裕一",
+                "popularity": 3
+              },
+              {
+                "num": "6",
+                "name": "セイウンパイオニア",
+                "jockey": "田山旺佑",
+                "popularity": 8
+              },
+              {
+                "num": "7",
+                "name": "タカノドリーム",
+                "jockey": "水沼元輝",
+                "popularity": 9
+              },
+              {
+                "num": "8",
+                "name": "ホッコームジカ",
+                "jockey": "大久保友",
+                "popularity": 1
+              },
+              {
+                "num": "9",
+                "name": "ユイノスレチガイ",
+                "jockey": "中山遥人",
+                "popularity": 2
+              },
+              {
+                "num": "10",
+                "name": "キアラボヌール",
+                "jockey": "藤田凌駕",
+                "popularity": 10
+              },
+              {
+                "num": "11",
+                "name": "グリミスティ",
+                "jockey": "近藤翔月",
+                "popularity": 6
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 2.75,
+              "flat": 0.35,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "3",
+              "name": "ルゼンチ",
+              "jockey": "新庄海誠",
+              "popularity": 7,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-25",
+                  "venue": "高知",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-23",
+                  "venue": "高知",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-07",
+                  "venue": "高知",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-06-21",
+                  "venue": "高知",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-10-14",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "4",
+              "name": "バオシェテンシ",
+              "jockey": "遠藤汰月",
+              "popularity": 5,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-31",
+                  "venue": "水沢",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-06-28",
+                  "venue": "盛岡",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-08-11",
+                  "venue": "盛岡",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-25",
+                  "venue": "盛岡",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-15",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "5",
+              "name": "ゴーゴーマンゴー",
+              "jockey": "柴田裕一",
+              "popularity": 3,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-06-30",
+                  "venue": "名古屋",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-17",
+                  "venue": "名古屋",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-20",
+                  "venue": "名古屋",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-03",
+                  "venue": "名古屋",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-16",
+                  "venue": "名古屋",
+                  "style": "chutan"
+                }
+              ]
+            },
+            {
+              "num": "11",
+              "name": "グリミスティ",
+              "jockey": "近藤翔月",
+              "popularity": 6,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-07-19",
+                  "venue": "小倉",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-08-01",
+                  "venue": "中京",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-08-16",
+                  "venue": "中京",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-06",
+                  "venue": "阪神",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-15",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "川崎11R 12/17",
+            "raceName": "リゲル特別(B1B2)",
+            "course": "ダート",
+            "distance": 2000,
+            "horses": [
+              {
+                "num": "1",
+                "name": "グロリオサ",
+                "jockey": "岡村健司",
+                "popularity": 8
+              },
+              {
+                "num": "2",
+                "name": "フィフティズ",
+                "jockey": "川島正太",
+                "popularity": 6
+              },
+              {
+                "num": "3",
+                "name": "レルアバド",
+                "jockey": "矢野貴之",
+                "popularity": 2
+              },
+              {
+                "num": "4",
+                "name": "リジン",
+                "jockey": "本田正重",
+                "popularity": 5
+              },
+              {
+                "num": "5",
+                "name": "ルトンワージ",
+                "jockey": "見越彬央",
+                "popularity": 3
+              },
+              {
+                "num": "6",
+                "name": "コスモギガンティア",
+                "jockey": "御神本訓",
+                "popularity": 1
+              },
+              {
+                "num": "7",
+                "name": "ハナノウタゲ",
+                "jockey": "新原周馬",
+                "popularity": 7
+              },
+              {
+                "num": "8",
+                "name": "カレンアルカンタラ",
+                "jockey": "山中悠希",
+                "popularity": 4
+              },
+              {
+                "num": "9",
+                "name": "ヒロシゲジャック",
+                "jockey": "笠野雄大",
+                "popularity": 9
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 2.75,
+              "flat": 0.35,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "1",
+              "name": "グロリオサ",
+              "jockey": "岡村健司",
+              "popularity": 8,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-07",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "name": "レルアバド",
+              "jockey": "矢野貴之",
+              "popularity": 2,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-22",
+                  "venue": "浦和",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-25",
+                  "venue": "浦和",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-06",
+                  "venue": "川崎",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-07-30",
+                  "venue": "川崎",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-09-10",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "5",
+              "name": "ルトンワージ",
+              "jockey": "見越彬央",
+              "popularity": 3,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-21",
+                  "venue": "浦和",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-26",
+                  "venue": "浦和",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-15",
+                  "venue": "浦和",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-10",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "8",
+              "name": "カレンアルカンタラ",
+              "jockey": "山中悠希",
+              "popularity": 4,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-02",
+                  "venue": "船橋",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "川崎12R 12/17",
+            "raceName": "湯河原梅林「梅の宴」特別(B3)",
+            "course": "ダート",
+            "distance": 1600,
+            "horses": [
+              {
+                "num": "1",
+                "name": "ハネダブライアン",
+                "jockey": "野畑凌",
+                "popularity": 3
+              },
+              {
+                "num": "2",
+                "name": "サヨノビッグホープ",
+                "jockey": "西啓太",
+                "popularity": 10
+              },
+              {
+                "num": "3",
+                "name": "ジーティーカイソク",
+                "jockey": "笹川翼",
+                "popularity": 4
+              },
+              {
+                "num": "4",
+                "name": "ルナフォルトゥーナ",
+                "jockey": "藤本現暉",
+                "popularity": 13
+              },
+              {
+                "num": "5",
+                "name": "ソリスレガーロ",
+                "jockey": "篠谷葵",
+                "popularity": 12
+              },
+              {
+                "num": "6",
+                "name": "ヤプシ",
+                "jockey": "岡村裕基",
+                "popularity": 14
+              },
+              {
+                "num": "7",
+                "name": "クロームウルフ",
+                "jockey": "池谷匠翔",
+                "popularity": 8
+              },
+              {
+                "num": "8",
+                "name": "コスタデラルス",
+                "jockey": "岡村健司",
+                "popularity": 11
+              },
+              {
+                "num": "9",
+                "name": "コパノモンタナ",
+                "jockey": "和田譲治",
+                "popularity": 9
+              },
+              {
+                "num": "10",
+                "name": "アイビーガオー",
+                "jockey": "新原周馬",
+                "popularity": 7
+              },
+              {
+                "num": "11",
+                "name": "ブルーオーシャン",
+                "jockey": "中山遥人",
+                "popularity": 5
+              },
+              {
+                "num": "12",
+                "name": "パワポケカノン",
+                "jockey": "古岡勇樹",
+                "popularity": 1
+              },
+              {
+                "num": "13",
+                "name": "リコーテリア",
+                "jockey": "佐野遥久",
+                "popularity": 2
+              },
+              {
+                "num": "14",
+                "name": "ベアアスムイ",
+                "jockey": "増田充宏",
+                "popularity": 6
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 2.75,
+              "flat": 0.35,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "3",
+              "name": "ジーティーカイソク",
+              "jockey": "笹川翼",
+              "popularity": 4,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-07",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-13",
+                  "venue": "川崎",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-06-16",
+                  "venue": "川崎",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-07-27",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "5",
+              "name": "ソリスレガーロ",
+              "jockey": "篠谷葵",
+              "popularity": 12,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-08",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-05",
+                  "venue": "船橋",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-22",
+                  "venue": "浦和",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "7",
+              "name": "クロームウルフ",
+              "jockey": "池谷匠翔",
+              "popularity": 8,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-10",
+                  "venue": "川崎",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "12",
+              "name": "パワポケカノン",
+              "jockey": "古岡勇樹",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-10",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-11",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-15",
+                  "venue": "川崎",
+                  "style": "koho"
+                }
+              ]
+            },
+            {
+              "num": "13",
+              "name": "リコーテリア",
+              "jockey": "佐野遥久",
+              "popularity": 2,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-09-01",
+                  "venue": "門別",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "14",
+              "name": "ベアアスムイ",
+              "jockey": "増田充宏",
+              "popularity": 6,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-10",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-14",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-17",
+                  "venue": "川崎",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-20",
+                  "venue": "川崎",
+                  "style": "chutan"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "笠松": {
+      "biasByCourse": {
+        "ダート": {
+          "bias": "front",
+          "source": "recent",
+          "daysUsed": 5,
+          "counts": {
+            "front": 17.075,
+            "flat": 0.5,
+            "diff": 4.875
+          }
+        }
+      },
+      "races": [
+        {
+          "race": {
+            "name": "笠松3R 12/17",
+            "raceName": "最強競馬AI☆SALA☆大昇天(C)",
+            "course": "ダート",
+            "distance": 1580,
+            "horses": [
+              {
+                "num": "1",
+                "name": "アスタウイン",
+                "jockey": "筒井勇介",
+                "popularity": 1
+              },
+              {
+                "num": "2",
+                "name": "ミュークトーマス",
+                "jockey": "細川智史",
+                "popularity": 5
+              },
+              {
+                "num": "3",
+                "name": "アドバンスモダン",
+                "jockey": "加藤聡一",
+                "popularity": 3
+              },
+              {
+                "num": "4",
+                "name": "アーチボールド",
+                "jockey": "藤原幹生",
+                "popularity": 8
+              },
+              {
+                "num": "5",
+                "name": "スマートアシェル",
+                "jockey": "井口裕貴",
+                "popularity": 6
+              },
+              {
+                "num": "6",
+                "name": "ヒルノエルニド",
+                "jockey": "深澤杏花",
+                "popularity": 7
+              },
+              {
+                "num": "7",
+                "name": "ジルコンテソーロ",
+                "jockey": "東川慎",
+                "popularity": 4
+              },
+              {
+                "num": "8",
+                "name": "タイセイネクサス",
+                "jockey": "渡辺竜也",
+                "popularity": 2
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 17.075,
+              "flat": 0.5,
+              "diff": 4.875
+            }
+          },
+          "horses": [
+            {
+              "num": "3",
+              "name": "アドバンスモダン",
+              "jockey": "加藤聡一",
+              "popularity": 3,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-31",
+                  "venue": "京都",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-28",
+                  "venue": "小倉",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-04",
+                  "venue": "金沢",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-08-18",
+                  "venue": "金沢",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-10-23",
+                  "venue": "笠松",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "笠松4R 12/17",
+            "raceName": "C級セレクション",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "リモート",
+                "jockey": "深澤杏花",
+                "popularity": 8
+              },
+              {
+                "num": "2",
+                "name": "ツマミグイ",
+                "jockey": "望月洵輝",
+                "popularity": 2
+              },
+              {
+                "num": "3",
+                "name": "ミスマリーゴールド",
+                "jockey": "東川慎",
+                "popularity": 9
+              },
+              {
+                "num": "4",
+                "name": "トリクシー",
+                "jockey": "黒澤愛斗",
+                "popularity": 3
+              },
+              {
+                "num": "5",
+                "name": "ハッピーノリクン",
+                "jockey": "塚本征吾",
+                "popularity": 7
+              },
+              {
+                "num": "6",
+                "name": "マルリンモンロー",
+                "jockey": "明星晴大",
+                "popularity": 1
+              },
+              {
+                "num": "7",
+                "name": "パーパスポイント",
+                "jockey": "丸野勝虎",
+                "popularity": 6
+              },
+              {
+                "num": "8",
+                "name": "オパールテソーロ",
+                "jockey": "細川智史",
+                "popularity": 4
+              },
+              {
+                "num": "9",
+                "name": "クリチャーシシー",
+                "jockey": "筒井勇介",
+                "popularity": 5
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 17.075,
+              "flat": 0.5,
+              "diff": 4.875
+            }
+          },
+          "horses": [
+            {
+              "num": "1",
+              "name": "リモート",
+              "jockey": "深澤杏花",
+              "popularity": 8,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-14",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-29",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-12",
+                  "venue": "笠松",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-06-26",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-09",
+                  "venue": "笠松",
+                  "style": "chutan"
+                }
+              ]
+            },
+            {
+              "num": "4",
+              "name": "トリクシー",
+              "jockey": "黒澤愛斗",
+              "popularity": 3,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-29",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-14",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-29",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-22",
+                  "venue": "笠松",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-10-22",
+                  "venue": "笠松",
+                  "style": "chutan"
+                }
+              ]
+            },
+            {
+              "num": "8",
+              "name": "オパールテソーロ",
+              "jockey": "細川智史",
+              "popularity": 4,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-06-25",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-08",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-22",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-24",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-22",
+                  "venue": "笠松",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "笠松6R 12/17",
+            "raceName": "裕也&なつ希ウェディング記念(C)",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "マチュ",
+                "jockey": "馬渕繁治",
+                "popularity": 6
+              },
+              {
+                "num": "2",
+                "name": "ベラジオガール",
+                "jockey": "明星晴大",
+                "popularity": 8
+              },
+              {
+                "num": "3",
+                "name": "エヴァンスベイ",
+                "jockey": "渡辺竜也",
+                "popularity": 1
+              },
+              {
+                "num": "4",
+                "name": "オパールグリーン",
+                "jockey": "東川慎",
+                "popularity": 5
+              },
+              {
+                "num": "5",
+                "name": "ピュアキショウ",
+                "jockey": "高木健",
+                "popularity": 7
+              },
+              {
+                "num": "6",
+                "name": "ミスエベレスト",
+                "jockey": "深澤杏花",
+                "popularity": 3
+              },
+              {
+                "num": "7",
+                "name": "バンビチャン",
+                "jockey": "筒井勇介",
+                "popularity": 4
+              },
+              {
+                "num": "8",
+                "name": "ジョイフルサンデー",
+                "jockey": "塚本征吾",
+                "popularity": 2
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 17.075,
+              "flat": 0.5,
+              "diff": 4.875
+            }
+          },
+          "horses": [
+            {
+              "num": "3",
+              "name": "エヴァンスベイ",
+              "jockey": "渡辺竜也",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-06-21",
+                  "venue": "東京",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-23",
+                  "venue": "笠松",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-10-22",
+                  "venue": "笠松",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "7",
+              "name": "バンビチャン",
+              "jockey": "筒井勇介",
+              "popularity": 4,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-07-08",
+                  "venue": "笠松",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-08-11",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-26",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-08",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-22",
+                  "venue": "笠松",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "笠松8R 12/17",
+            "raceName": "C8組",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "スッサンファースト",
+                "jockey": "藤原幹生",
+                "popularity": 7
+              },
+              {
+                "num": "2",
+                "name": "プロペラシャフト",
+                "jockey": "丸山真一",
+                "popularity": 6
+              },
+              {
+                "num": "3",
+                "name": "ラインシュトラール",
+                "jockey": "深澤杏花",
+                "popularity": 8
+              },
+              {
+                "num": "4",
+                "name": "ミズノミヤコ",
+                "jockey": "井口裕貴",
+                "popularity": 4
+              },
+              {
+                "num": "5",
+                "name": "デルマレッドスター",
+                "jockey": "塚本征吾",
+                "popularity": 5
+              },
+              {
+                "num": "6",
+                "name": "ホウライショウ",
+                "jockey": "黒澤愛斗",
+                "popularity": 3
+              },
+              {
+                "num": "7",
+                "name": "サートゥルチェア",
+                "jockey": "東川慎",
+                "popularity": 2
+              },
+              {
+                "num": "8",
+                "name": "カセノソレイユ",
+                "jockey": "望月洵輝",
+                "popularity": 1
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 17.075,
+              "flat": 0.5,
+              "diff": 4.875
+            }
+          },
+          "horses": [
+            {
+              "num": "4",
+              "name": "ミズノミヤコ",
+              "jockey": "井口裕貴",
+              "popularity": 4,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-19",
+                  "venue": "福島",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-28",
+                  "venue": "盛岡",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-08",
+                  "venue": "新潟",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-23",
+                  "venue": "笠松",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-10-22",
+                  "venue": "笠松",
+                  "style": "chutan"
+                }
+              ]
+            },
+            {
+              "num": "7",
+              "name": "サートゥルチェア",
+              "jockey": "東川慎",
+              "popularity": 2,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-08-29",
+                  "venue": "札幌",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "8",
+              "name": "カセノソレイユ",
+              "jockey": "望月洵輝",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-26",
+                  "venue": "東京",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-06-11",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-26",
+                  "venue": "新潟",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-26",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-24",
+                  "venue": "新潟",
+                  "style": "koho"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "笠松10R 12/17",
+            "raceName": "冬のエクスプレス賞(B)",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "ハイエストランク",
+                "jockey": "丸野勝虎",
+                "popularity": 2
+              },
+              {
+                "num": "2",
+                "name": "デアルーチェ",
+                "jockey": "明星晴大",
+                "popularity": 1
+              },
+              {
+                "num": "3",
+                "name": "サラニキケン",
+                "jockey": "塚本征吾",
+                "popularity": 3
+              },
+              {
+                "num": "4",
+                "name": "サンセットカラー",
+                "jockey": "深澤杏花",
+                "popularity": 5
+              },
+              {
+                "num": "5",
+                "name": "プエルタアスール",
+                "jockey": "向山牧",
+                "popularity": 7
+              },
+              {
+                "num": "6",
+                "name": "モーモーレインボー",
+                "jockey": "井口裕貴",
+                "popularity": 4
+              },
+              {
+                "num": "7",
+                "name": "ウィステリアベル",
+                "jockey": "細川智史",
+                "popularity": 8
+              },
+              {
+                "num": "8",
+                "name": "ネオアマゾネス",
+                "jockey": "森島貴之",
+                "popularity": 6
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 17.075,
+              "flat": 0.5,
+              "diff": 4.875
+            }
+          },
+          "horses": [
+            {
+              "num": "5",
+              "name": "プエルタアスール",
+              "jockey": "向山牧",
+              "popularity": 7,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-06-26",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-09",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-23",
+                  "venue": "笠松",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-09-09",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-22",
+                  "venue": "笠松",
+                  "style": "koho"
+                }
+              ]
+            },
+            {
+              "num": "7",
+              "name": "ウィステリアベル",
+              "jockey": "細川智史",
+              "popularity": 8,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-07-09",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-14",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-10",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-23",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-12-02",
+                  "venue": "笠松",
+                  "style": "chutan"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "笠松11R 12/17",
+            "raceName": "冬萌特別(B)",
+            "course": "ダート",
+            "distance": 1580,
+            "horses": [
+              {
+                "num": "1",
+                "name": "スペシャライト",
+                "jockey": "向山牧",
+                "popularity": 6
+              },
+              {
+                "num": "2",
+                "name": "イクスクローバー",
+                "jockey": "藤原幹生",
+                "popularity": 7
+              },
+              {
+                "num": "3",
+                "name": "パレットフレイバー",
+                "jockey": "馬渕繁治",
+                "popularity": 5
+              },
+              {
+                "num": "4",
+                "name": "ワナカ",
+                "jockey": "望月洵輝",
+                "popularity": 3
+              },
+              {
+                "num": "5",
+                "name": "ファセット",
+                "jockey": "明星晴大",
+                "popularity": 4
+              },
+              {
+                "num": "6",
+                "name": "シャンドゥルン",
+                "jockey": "東川慎",
+                "popularity": 9
+              },
+              {
+                "num": "7",
+                "name": "バレオリア",
+                "jockey": "横川怜央",
+                "popularity": 8
+              },
+              {
+                "num": "8",
+                "name": "トゥレイス",
+                "jockey": "塚本征吾",
+                "popularity": 1
+              },
+              {
+                "num": "9",
+                "name": "エイシンディアマン",
+                "jockey": "渡辺竜也",
+                "popularity": 2
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 17.075,
+              "flat": 0.5,
+              "diff": 4.875
+            }
+          },
+          "horses": [
+            {
+              "num": "3",
+              "name": "パレットフレイバー",
+              "jockey": "馬渕繁治",
+              "popularity": 5,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-08-09",
+                  "venue": "中京",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-09-11",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-23",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-22",
+                  "venue": "笠松",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-12-02",
+                  "venue": "笠松",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "4",
+              "name": "ワナカ",
+              "jockey": "望月洵輝",
+              "popularity": 3,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-06-24",
+                  "venue": "浦和",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-15",
+                  "venue": "浦和",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-08-10",
+                  "venue": "盛岡",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-25",
+                  "venue": "盛岡",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-13",
+                  "venue": "水沢",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "8",
+              "name": "トゥレイス",
+              "jockey": "塚本征吾",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-26",
+                  "venue": "福島",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-07-04",
+                  "venue": "福島",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-08-11",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-24",
+                  "venue": "笠松",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "9",
+              "name": "エイシンディアマン",
+              "jockey": "渡辺竜也",
+              "popularity": 2,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-14",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-27",
+                  "venue": "笠松",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-12-02",
+                  "venue": "笠松",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "園田": {
+      "biasByCourse": {
+        "ダート": {
+          "bias": "front",
+          "source": "recent",
+          "daysUsed": 5,
+          "counts": {
+            "front": 6.025,
+            "flat": 0.55,
+            "diff": 2.2
+          }
+        }
+      },
+      "races": [
+        {
+          "race": {
+            "name": "園田1R 12/17",
+            "raceName": "2歳未勝利",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "ユイチャンファイト",
+                "jockey": "山本屋太",
+                "popularity": 6
+              },
+              {
+                "num": "2",
+                "name": "ワンライトマン",
+                "jockey": "山本咲希",
+                "popularity": 1
+              },
+              {
+                "num": "3",
+                "name": "マロンチーヌ",
+                "jockey": "杉浦健太",
+                "popularity": 2
+              },
+              {
+                "num": "4",
+                "name": "ゴールドブレゲ",
+                "jockey": "吉村智洋",
+                "popularity": 5
+              },
+              {
+                "num": "5",
+                "name": "モーニングファイト",
+                "jockey": "大山真吾",
+                "popularity": 10
+              },
+              {
+                "num": "6",
+                "name": "カツヨウザン",
+                "jockey": "土方颯太",
+                "popularity": 9
+              },
+              {
+                "num": "7",
+                "name": "クラインアベニュー",
+                "jockey": "井上幹太",
+                "popularity": 8
+              },
+              {
+                "num": "8",
+                "name": "ブエナモーダ",
+                "jockey": "渡瀬和幸",
+                "popularity": 7
+              },
+              {
+                "num": "9",
+                "name": "ダランダダーン",
+                "jockey": "南部楓馬",
+                "popularity": 4
+              },
+              {
+                "num": "10",
+                "name": "エストジュール",
+                "jockey": "長尾翼玖",
+                "popularity": 12
+              },
+              {
+                "num": "11",
+                "name": "オーガ",
+                "jockey": "竹村達也",
+                "popularity": 11
+              },
+              {
+                "num": "12",
+                "name": "リンゴヒメ",
+                "jockey": "小谷哲平",
+                "popularity": 3
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 6.025,
+              "flat": 0.55,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "1",
+              "name": "ユイチャンファイト",
+              "jockey": "山本屋太",
+              "popularity": 6,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-07-25",
+                  "venue": "新潟",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-17",
+                  "venue": "京都",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-12-02",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "園田2R 12/17",
+            "raceName": "C3二",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "サクラトップロール",
+                "jockey": "渡瀬和幸",
+                "popularity": 5
+              },
+              {
+                "num": "2",
+                "name": "ワンダーエルピス",
+                "jockey": "高橋洸佑",
+                "popularity": 10
+              },
+              {
+                "num": "3",
+                "name": "エコロアモーレ",
+                "jockey": "高畑皓一",
+                "popularity": 9
+              },
+              {
+                "num": "4",
+                "name": "スタンダールロマン",
+                "jockey": "山本咲希",
+                "popularity": 8
+              },
+              {
+                "num": "5",
+                "name": "ブロンドエール",
+                "jockey": "土方颯太",
+                "popularity": 6
+              },
+              {
+                "num": "6",
+                "name": "カドサンガンバル",
+                "jockey": "杉浦健太",
+                "popularity": 3
+              },
+              {
+                "num": "7",
+                "name": "ココリカレドニアン",
+                "jockey": "小牧太",
+                "popularity": 2
+              },
+              {
+                "num": "8",
+                "name": "アルザード",
+                "jockey": "竹村達也",
+                "popularity": 7
+              },
+              {
+                "num": "9",
+                "name": "ダイシチセイ",
+                "jockey": "井上幹太",
+                "popularity": 4
+              },
+              {
+                "num": "10",
+                "name": "ビガーサンライズ",
+                "jockey": "南部楓馬",
+                "popularity": 1
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 6.025,
+              "flat": 0.55,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "6",
+              "name": "カドサンガンバル",
+              "jockey": "杉浦健太",
+              "popularity": 3,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-15",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-05",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-15",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-05",
+                  "venue": "園田",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-09-24",
+                  "venue": "園田",
+                  "style": "chutan"
+                }
+              ]
+            },
+            {
+              "num": "10",
+              "name": "ビガーサンライズ",
+              "jockey": "南部楓馬",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-28",
+                  "venue": "園田",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-06-18",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-09",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-30",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-20",
+                  "venue": "園田",
+                  "style": "chutan"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "園田3R 12/17",
+            "raceName": "C3一",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "ティアラアスール",
+                "jockey": "田野豊三",
+                "popularity": 10
+              },
+              {
+                "num": "2",
+                "name": "メイショウウナバラ",
+                "jockey": "南部楓馬",
+                "popularity": 2
+              },
+              {
+                "num": "3",
+                "name": "エコロアテナ",
+                "jockey": "大山真吾",
+                "popularity": 9
+              },
+              {
+                "num": "4",
+                "name": "ミヤジマミコ",
+                "jockey": "竹村達也",
+                "popularity": 7
+              },
+              {
+                "num": "5",
+                "name": "フレイムフォース",
+                "jockey": "井上幹太",
+                "popularity": 3
+              },
+              {
+                "num": "6",
+                "name": "イーグルチョイス",
+                "jockey": "廣瀬航",
+                "popularity": 1
+              },
+              {
+                "num": "7",
+                "name": "チョウリニア",
+                "jockey": "長尾翼玖",
+                "popularity": 6
+              },
+              {
+                "num": "8",
+                "name": "クライオブジアース",
+                "jockey": "土方颯太",
+                "popularity": 8
+              },
+              {
+                "num": "9",
+                "name": "ヴァイスリヒト",
+                "jockey": "笹田知宏",
+                "popularity": 4
+              },
+              {
+                "num": "10",
+                "name": "ベビーヴァギー",
+                "jockey": "吉村智洋",
+                "popularity": 5
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 6.025,
+              "flat": 0.55,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "5",
+              "name": "フレイムフォース",
+              "jockey": "井上幹太",
+              "popularity": 3,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-07-22",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-13",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-02",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-24",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-14",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "園田4R 12/17",
+            "raceName": "イオ賞C2三",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "カネショウラッシュ",
+                "jockey": "杉浦健太",
+                "popularity": 8
+              },
+              {
+                "num": "2",
+                "name": "ハイラブエナン",
+                "jockey": "高橋洸佑",
+                "popularity": 10
+              },
+              {
+                "num": "3",
+                "name": "キャノンボール",
+                "jockey": "廣瀬航",
+                "popularity": 7
+              },
+              {
+                "num": "4",
+                "name": "チャンピオンセーラ",
+                "jockey": "山本咲希",
+                "popularity": 5
+              },
+              {
+                "num": "5",
+                "name": "チェリータイム",
+                "jockey": "吉村智洋",
+                "popularity": 2
+              },
+              {
+                "num": "6",
+                "name": "サンネンハナグミ",
+                "jockey": "渡瀬和幸",
+                "popularity": 6
+              },
+              {
+                "num": "7",
+                "name": "イレブンアップ",
+                "jockey": "佐々木世",
+                "popularity": 9
+              },
+              {
+                "num": "8",
+                "name": "アスクサステナブル",
+                "jockey": "小谷哲平",
+                "popularity": 3
+              },
+              {
+                "num": "9",
+                "name": "アビル",
+                "jockey": "下原理",
+                "popularity": 1
+              },
+              {
+                "num": "10",
+                "name": "サルデグラス",
+                "jockey": "井上幹太",
+                "popularity": 4
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 6.025,
+              "flat": 0.55,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "3",
+              "name": "キャノンボール",
+              "jockey": "廣瀬航",
+              "popularity": 7,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-10-23",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "9",
+              "name": "アビル",
+              "jockey": "下原理",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-18",
+                  "venue": "阪神",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-23",
+                  "venue": "中京",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-22",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "園田5R 12/17",
+            "raceName": "エウロパ賞C3",
+            "course": "ダート",
+            "distance": 1230,
+            "horses": [
+              {
+                "num": "1",
+                "name": "インタールード",
+                "jockey": "小谷周平",
+                "popularity": 5
+              },
+              {
+                "num": "2",
+                "name": "テルモピュライ",
+                "jockey": "南部楓馬",
+                "popularity": 9
+              },
+              {
+                "num": "3",
+                "name": "アウトサイドベット",
+                "jockey": "高橋洸佑",
+                "popularity": 3
+              },
+              {
+                "num": "4",
+                "name": "ロサバンクシア",
+                "jockey": "塩津璃菜",
+                "popularity": 12
+              },
+              {
+                "num": "5",
+                "name": "マジックエミリア",
+                "jockey": "佐々木世",
+                "popularity": 11
+              },
+              {
+                "num": "6",
+                "name": "テイケイリノ",
+                "jockey": "廣瀬航",
+                "popularity": 7
+              },
+              {
+                "num": "7",
+                "name": "メイショウコトダマ",
+                "jockey": "川原正一",
+                "popularity": 1
+              },
+              {
+                "num": "8",
+                "name": "ボヌールバイオ",
+                "jockey": "大山真吾",
+                "popularity": 8
+              },
+              {
+                "num": "9",
+                "name": "トレジャーブルー",
+                "jockey": "田野豊三",
+                "popularity": 10
+              },
+              {
+                "num": "10",
+                "name": "ハイライフ",
+                "jockey": "小谷哲平",
+                "popularity": 4
+              },
+              {
+                "num": "11",
+                "name": "スマートキングダム",
+                "jockey": "井上幹太",
+                "popularity": 2
+              },
+              {
+                "num": "12",
+                "name": "ステップアイ",
+                "jockey": "下原理",
+                "popularity": 6
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 6.025,
+              "flat": 0.55,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "1",
+              "name": "インタールード",
+              "jockey": "小谷周平",
+              "popularity": 5,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-06-12",
+                  "venue": "園田",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-07-10",
+                  "venue": "園田",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-07-31",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-20",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-11",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "7",
+              "name": "メイショウコトダマ",
+              "jockey": "川原正一",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-14",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-07",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "園田6R 12/17",
+            "raceName": "C1",
+            "course": "ダート",
+            "distance": 820,
+            "horses": [
+              {
+                "num": "1",
+                "name": "カワキタボーダレス",
+                "jockey": "吉村智洋",
+                "popularity": 3
+              },
+              {
+                "num": "2",
+                "name": "エコロデュラン",
+                "jockey": "塩津璃菜",
+                "popularity": 1
+              },
+              {
+                "num": "3",
+                "name": "ベラジオアブロード",
+                "jockey": "山本咲希",
+                "popularity": 2
+              },
+              {
+                "num": "4",
+                "name": "タマモキャロル",
+                "jockey": "竹村達也",
+                "popularity": 8
+              },
+              {
+                "num": "5",
+                "name": "ドゥラルーナ",
+                "jockey": "土方颯太",
+                "popularity": 12
+              },
+              {
+                "num": "6",
+                "name": "ミストルティン",
+                "jockey": "南部楓馬",
+                "popularity": 10
+              },
+              {
+                "num": "7",
+                "name": "アサカラヴラヴ",
+                "jockey": "佐々木世",
+                "popularity": 4
+              },
+              {
+                "num": "8",
+                "name": "ムキズ",
+                "jockey": "杉浦健太",
+                "popularity": 9
+              },
+              {
+                "num": "9",
+                "name": "アングラー",
+                "jockey": "下原理",
+                "popularity": 5
+              },
+              {
+                "num": "10",
+                "name": "アッケシ",
+                "jockey": "小谷哲平",
+                "popularity": 7
+              },
+              {
+                "num": "11",
+                "name": "コモリボルダー",
+                "jockey": "田野豊三",
+                "popularity": 6
+              },
+              {
+                "num": "12",
+                "name": "ビーマイセルフ",
+                "jockey": "小谷周平",
+                "popularity": 11
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 6.025,
+              "flat": 0.55,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "3",
+              "name": "ベラジオアブロード",
+              "jockey": "山本咲希",
+              "popularity": 2,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-07-23",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-20",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-11",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-16",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-12-03",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "7",
+              "name": "アサカラヴラヴ",
+              "jockey": "佐々木世",
+              "popularity": 4,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-15",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-13",
+                  "venue": "園田",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-05-27",
+                  "venue": "園田",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-09-09",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-12-03",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "11",
+              "name": "コモリボルダー",
+              "jockey": "田野豊三",
+              "popularity": 6,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-07-23",
+                  "venue": "園田",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-08-05",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-20",
+                  "venue": "園田",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-09-02",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-18",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "園田7R 12/17",
+            "raceName": "C2二",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "サチノブーケ",
+                "jockey": "杉浦健太",
+                "popularity": 7
+              },
+              {
+                "num": "2",
+                "name": "ブリングジョイ",
+                "jockey": "高橋洸佑",
+                "popularity": 8
+              },
+              {
+                "num": "3",
+                "name": "リリーサンダー",
+                "jockey": "下原理",
+                "popularity": 2
+              },
+              {
+                "num": "4",
+                "name": "メイショウヒタカミ",
+                "jockey": "山本咲希",
+                "popularity": 1
+              },
+              {
+                "num": "5",
+                "name": "キャスケード",
+                "jockey": "廣瀬航",
+                "popularity": 4
+              },
+              {
+                "num": "6",
+                "name": "メイショウピスカリ",
+                "jockey": "板野央",
+                "popularity": 10
+              },
+              {
+                "num": "7",
+                "name": "オレンジフィールド",
+                "jockey": "田野豊三",
+                "popularity": 3
+              },
+              {
+                "num": "8",
+                "name": "ランウェイミューズ",
+                "jockey": "吉村智洋",
+                "popularity": 5
+              },
+              {
+                "num": "9",
+                "name": "ギャラン",
+                "jockey": "塩津璃菜",
+                "popularity": 9
+              },
+              {
+                "num": "10",
+                "name": "ワンダーキュイラス",
+                "jockey": "笹田知宏",
+                "popularity": 6
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 6.025,
+              "flat": 0.55,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "3",
+              "name": "リリーサンダー",
+              "jockey": "下原理",
+              "popularity": 2,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-06-06",
+                  "venue": "阪神",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-07-19",
+                  "venue": "小倉",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-01",
+                  "venue": "中京",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-09-02",
+                  "venue": "大井",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "4",
+              "name": "メイショウヒタカミ",
+              "jockey": "山本咲希",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-11",
+                  "venue": "阪神",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-02",
+                  "venue": "京都",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-09",
+                  "venue": "中京",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-30",
+                  "venue": "中京",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-09-12",
+                  "venue": "阪神",
+                  "style": "koho"
+                }
+              ]
+            },
+            {
+              "num": "5",
+              "name": "キャスケード",
+              "jockey": "廣瀬航",
+              "popularity": 4,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-02",
+                  "venue": "京都",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-06-06",
+                  "venue": "阪神",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-08",
+                  "venue": "中京",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-22",
+                  "venue": "中京",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-12",
+                  "venue": "阪神",
+                  "style": "chutan"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "園田8R 12/17",
+            "raceName": "C2一",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "ザムーン",
+                "jockey": "大山真吾",
+                "popularity": 10
+              },
+              {
+                "num": "2",
+                "name": "トモジャイブ",
+                "jockey": "小牧太",
+                "popularity": null
+              },
+              {
+                "num": "3",
+                "name": "ホウオウロレンシア",
+                "jockey": "吉村智洋",
+                "popularity": 1
+              },
+              {
+                "num": "4",
+                "name": "ファツアップ",
+                "jockey": "南部楓馬",
+                "popularity": 9
+              },
+              {
+                "num": "5",
+                "name": "ハピネスサンライズ",
+                "jockey": "下原理",
+                "popularity": 2
+              },
+              {
+                "num": "6",
+                "name": "クレスコフェーヴ",
+                "jockey": "佐々木世",
+                "popularity": 3
+              },
+              {
+                "num": "7",
+                "name": "パイラタナー",
+                "jockey": "田野豊三",
+                "popularity": 4
+              },
+              {
+                "num": "8",
+                "name": "クリノクーチャン",
+                "jockey": "山本咲希",
+                "popularity": 7
+              },
+              {
+                "num": "9",
+                "name": "シューペルブリアン",
+                "jockey": "小谷周平",
+                "popularity": 8
+              },
+              {
+                "num": "10",
+                "name": "ナムラオットー",
+                "jockey": "塩津璃菜",
+                "popularity": 6
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 6.025,
+              "flat": 0.55,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "3",
+              "name": "ホウオウロレンシア",
+              "jockey": "吉村智洋",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-08-02",
+                  "venue": "札幌",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-16",
+                  "venue": "札幌",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-06",
+                  "venue": "中山",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-10-23",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-12-02",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "10",
+              "name": "ナムラオットー",
+              "jockey": "塩津璃菜",
+              "popularity": 6,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-08-20",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-02",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-18",
+                  "venue": "園田",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-10-15",
+                  "venue": "園田",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-12-02",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "園田9R 12/17",
+            "raceName": "C1",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "スターアイセーラ",
+                "jockey": "土方颯太",
+                "popularity": 8
+              },
+              {
+                "num": "2",
+                "name": "キーベスト",
+                "jockey": "川原正一",
+                "popularity": 4
+              },
+              {
+                "num": "3",
+                "name": "マラカイト",
+                "jockey": "井上幹太",
+                "popularity": 12
+              },
+              {
+                "num": "4",
+                "name": "キーチファイター",
+                "jockey": "杉浦健太",
+                "popularity": 9
+              },
+              {
+                "num": "5",
+                "name": "メイショウドキョウ",
+                "jockey": "笹田知宏",
+                "popularity": 2
+              },
+              {
+                "num": "6",
+                "name": "ララモンドール",
+                "jockey": "小谷哲平",
+                "popularity": 5
+              },
+              {
+                "num": "7",
+                "name": "スマートビーナス",
+                "jockey": "田野豊三",
+                "popularity": 11
+              },
+              {
+                "num": "8",
+                "name": "エバイダンス",
+                "jockey": "小牧太",
+                "popularity": 1
+              },
+              {
+                "num": "9",
+                "name": "レベッカレインボー",
+                "jockey": "山本咲希",
+                "popularity": 7
+              },
+              {
+                "num": "10",
+                "name": "ノーテンピーカン",
+                "jockey": "小谷周平",
+                "popularity": 6
+              },
+              {
+                "num": "11",
+                "name": "デンタルフロス",
+                "jockey": "竹村達也",
+                "popularity": 10
+              },
+              {
+                "num": "12",
+                "name": "メイショウライズ",
+                "jockey": "吉村智洋",
+                "popularity": 3
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 6.025,
+              "flat": 0.55,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "2",
+              "name": "キーベスト",
+              "jockey": "川原正一",
+              "popularity": 4,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-20",
+                  "venue": "園田",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-05-29",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-17",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-09",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-24",
+                  "venue": "園田",
+                  "style": "chutan"
+                }
+              ]
+            },
+            {
+              "num": "8",
+              "name": "エバイダンス",
+              "jockey": "小牧太",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-05",
+                  "venue": "阪神",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-13",
+                  "venue": "阪神",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-08",
+                  "venue": "中京",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-23",
+                  "venue": "中京",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-06",
+                  "venue": "阪神",
+                  "style": "chutan"
+                }
+              ]
+            },
+            {
+              "num": "9",
+              "name": "レベッカレインボー",
+              "jockey": "山本咲希",
+              "popularity": 7,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-06-19",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-16",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-14",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-03",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-15",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "12",
+              "name": "メイショウライズ",
+              "jockey": "吉村智洋",
+              "popularity": 3,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-14",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-07",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-24",
+                  "venue": "園田",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-10-16",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "園田10R 12/17",
+            "raceName": "B2二",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "スナークサンダー",
+                "jockey": "大山真吾",
+                "popularity": 6
+              },
+              {
+                "num": "2",
+                "name": "ソッコータルマカ",
+                "jockey": "山本咲希",
+                "popularity": 3
+              },
+              {
+                "num": "3",
+                "name": "スペイスフォース",
+                "jockey": "塩津璃菜",
+                "popularity": 11
+              },
+              {
+                "num": "4",
+                "name": "デュアルタスク",
+                "jockey": "佐々木世",
+                "popularity": 8
+              },
+              {
+                "num": "5",
+                "name": "ビッキーファースト",
+                "jockey": "高畑皓一",
+                "popularity": 10
+              },
+              {
+                "num": "6",
+                "name": "ルヴァンヴェール",
+                "jockey": "杉浦健太",
+                "popularity": null
+              },
+              {
+                "num": "7",
+                "name": "ピンクマルガリータ",
+                "jockey": "高橋洸佑",
+                "popularity": 7
+              },
+              {
+                "num": "8",
+                "name": "ユニバーサルラヴ",
+                "jockey": "吉村智洋",
+                "popularity": 4
+              },
+              {
+                "num": "9",
+                "name": "ラガークイン",
+                "jockey": "小牧太",
+                "popularity": 1
+              },
+              {
+                "num": "10",
+                "name": "ギユウ",
+                "jockey": "廣瀬航",
+                "popularity": 5
+              },
+              {
+                "num": "11",
+                "name": "フラッシュケリー",
+                "jockey": "下原理",
+                "popularity": 2
+              },
+              {
+                "num": "12",
+                "name": "クイッククイーン",
+                "jockey": "川原正一",
+                "popularity": 9
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 6.025,
+              "flat": 0.55,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "1",
+              "name": "スナークサンダー",
+              "jockey": "大山真吾",
+              "popularity": 6,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-07",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-04-28",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-03",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-25",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-14",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "name": "ソッコータルマカ",
+              "jockey": "山本咲希",
+              "popularity": 3,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-05-23",
+                  "venue": "高知",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-06-06",
+                  "venue": "高知",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-20",
+                  "venue": "高知",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-07-04",
+                  "venue": "高知",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-24",
+                  "venue": "高知",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "5",
+              "name": "ビッキーファースト",
+              "jockey": "高畑皓一",
+              "popularity": 10,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-06-28",
+                  "venue": "高知",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-07-12",
+                  "venue": "高知",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-15",
+                  "venue": "佐賀",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-08-29",
+                  "venue": "佐賀",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-19",
+                  "venue": "佐賀",
+                  "style": "koho"
+                }
+              ]
+            },
+            {
+              "num": "7",
+              "name": "ピンクマルガリータ",
+              "jockey": "高橋洸佑",
+              "popularity": 7,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-22",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-13",
+                  "venue": "園田",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-07-22",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-12",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-16",
+                  "venue": "園田",
+                  "style": "chutan"
+                }
+              ]
+            },
+            {
+              "num": "9",
+              "name": "ラガークイン",
+              "jockey": "小牧太",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-25",
+                  "venue": "京都",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-07-26",
+                  "venue": "中京",
+                  "style": "koho"
+                },
+                {
+                  "date": "2026-08-15",
+                  "venue": "中京",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-24",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-23",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            },
+            {
+              "num": "11",
+              "name": "フラッシュケリー",
+              "jockey": "下原理",
+              "popularity": 2,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-04-16",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-04-29",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-05-27",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-06-10",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-10-22",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "園田11R 12/17",
+            "raceName": "日高軽種馬農業協同組合特別B2一",
+            "course": "ダート",
+            "distance": 1400,
+            "horses": [
+              {
+                "num": "1",
+                "name": "ビジュードネージュ",
+                "jockey": "小谷周平",
+                "popularity": 10
+              },
+              {
+                "num": "2",
+                "name": "ボンズドゥッカ",
+                "jockey": "廣瀬航",
+                "popularity": 1
+              },
+              {
+                "num": "3",
+                "name": "シェナマックス",
+                "jockey": "竹村達也",
+                "popularity": 3
+              },
+              {
+                "num": "4",
+                "name": "ノイジーアプローチ",
+                "jockey": "高畑皓一",
+                "popularity": 12
+              },
+              {
+                "num": "5",
+                "name": "アングレ",
+                "jockey": "下原理",
+                "popularity": 2
+              },
+              {
+                "num": "6",
+                "name": "ナムラオリビア",
+                "jockey": "南部楓馬",
+                "popularity": null
+              },
+              {
+                "num": "7",
+                "name": "フセノオーロラ",
+                "jockey": "田野豊三",
+                "popularity": 4
+              },
+              {
+                "num": "8",
+                "name": "リリーオブザハート",
+                "jockey": "小谷哲平",
+                "popularity": 5
+              },
+              {
+                "num": "9",
+                "name": "グランレイハート",
+                "jockey": "塩津璃菜",
+                "popularity": 7
+              },
+              {
+                "num": "10",
+                "name": "マイネルアラウダ",
+                "jockey": "山本屋太",
+                "popularity": 6
+              },
+              {
+                "num": "11",
+                "name": "プレジールミノル",
+                "jockey": "大山真吾",
+                "popularity": 8
+              },
+              {
+                "num": "12",
+                "name": "ヴォラヴィア",
+                "jockey": "佐々木世",
+                "popularity": 11
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 6.025,
+              "flat": 0.55,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "5",
+              "name": "アングレ",
+              "jockey": "下原理",
+              "popularity": 2,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-10-15",
+                  "venue": "園田",
+                  "style": "senkou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "race": {
+            "name": "園田12R 12/17",
+            "raceName": "C2",
+            "course": "ダート",
+            "distance": 1700,
+            "horses": [
+              {
+                "num": "1",
+                "name": "ホウオウファラオ",
+                "jockey": "廣瀬航",
+                "popularity": 1
+              },
+              {
+                "num": "2",
+                "name": "マイネルトラキア",
+                "jockey": "竹村達也",
+                "popularity": 8
+              },
+              {
+                "num": "3",
+                "name": "テイムキッド",
+                "jockey": "小牧太",
+                "popularity": 9
+              },
+              {
+                "num": "4",
+                "name": "エナアスコット",
+                "jockey": "井上幹太",
+                "popularity": 3
+              },
+              {
+                "num": "5",
+                "name": "シギーコルエンド",
+                "jockey": "下原理",
+                "popularity": 10
+              },
+              {
+                "num": "6",
+                "name": "パフオブウインド",
+                "jockey": "大山真吾",
+                "popularity": 7
+              },
+              {
+                "num": "7",
+                "name": "ウェンロック",
+                "jockey": "笹田知宏",
+                "popularity": 11
+              },
+              {
+                "num": "8",
+                "name": "ナッシングベター",
+                "jockey": "土方颯太",
+                "popularity": 12
+              },
+              {
+                "num": "9",
+                "name": "エムザックドリーム",
+                "jockey": "佐々木世",
+                "popularity": 5
+              },
+              {
+                "num": "10",
+                "name": "エイシンジザイテン",
+                "jockey": "杉浦健太",
+                "popularity": 4
+              },
+              {
+                "num": "11",
+                "name": "ジュラトリー",
+                "jockey": "川原正一",
+                "popularity": 6
+              },
+              {
+                "num": "12",
+                "name": "スナークホクサイ",
+                "jockey": "田野豊三",
+                "popularity": 2
+              }
+            ]
+          },
+          "bias": {
+            "bias": "front",
+            "source": "recent",
+            "daysUsed": 5,
+            "counts": {
+              "front": 6.025,
+              "flat": 0.55,
+              "diff": 2.2
+            }
+          },
+          "horses": [
+            {
+              "num": "1",
+              "name": "ホウオウファラオ",
+              "jockey": "廣瀬航",
+              "popularity": 1,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-07-19",
+                  "venue": "函館",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-09",
+                  "venue": "札幌",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-08-23",
+                  "venue": "札幌",
+                  "style": "chutan"
+                },
+                {
+                  "date": "2026-08-30",
+                  "venue": "札幌",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-06",
+                  "venue": "札幌",
+                  "style": "chutan"
+                }
+              ]
+            },
+            {
+              "num": "10",
+              "name": "エイシンジザイテン",
+              "jockey": "杉浦健太",
+              "popularity": 4,
+              "style": "senkou",
+              "recentRaces": [
+                {
+                  "date": "2026-06-13",
+                  "venue": "東京",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-03",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-09-24",
+                  "venue": "園田",
+                  "style": "senkou"
+                },
+                {
+                  "date": "2026-12-02",
+                  "venue": "園田",
+                  "style": "chutan"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

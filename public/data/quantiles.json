@@ -2,8 +2,8 @@
   "水沢": {
     "q1": 0.7142857142857143,
     "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 246,
+    "median": 0.875,
+    "sampleSize": 205,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 22
@@ -11,33 +11,33 @@
   "川崎": {
     "q1": 0.7142857142857143,
     "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 246,
+    "median": 0.875,
+    "sampleSize": 205,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 7
   },
   "笠松": {
-    "q1": 0.8035714285714286,
+    "q1": 0.8571428571428571,
     "q3": 1,
     "median": 1,
-    "sampleSize": 51,
+    "sampleSize": 42,
     "reliable": true,
     "source": "own"
   },
   "園田": {
-    "q1": 0.8,
+    "q1": 0.8571428571428571,
     "q3": 1,
-    "median": 0.8888888888888888,
-    "sampleSize": 57,
+    "median": 1,
+    "sampleSize": 47,
     "reliable": true,
     "source": "own"
   },
   "金沢": {
     "q1": 0.7142857142857143,
     "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 246,
+    "median": 0.875,
+    "sampleSize": 205,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 17
@@ -45,8 +45,8 @@
   "高知": {
     "q1": 0.7142857142857143,
     "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 246,
+    "median": 0.875,
+    "sampleSize": 205,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 17
@@ -54,8 +54,8 @@
   "名古屋": {
     "q1": 0.7142857142857143,
     "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 246,
+    "median": 0.875,
+    "sampleSize": 205,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 5
@@ -63,8 +63,8 @@
   "大井": {
     "q1": 0.7142857142857143,
     "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 246,
+    "median": 0.875,
+    "sampleSize": 205,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 19
@@ -72,8 +72,8 @@
   "盛岡": {
     "q1": 0.7142857142857143,
     "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 246,
+    "median": 0.875,
+    "sampleSize": 205,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 5
@@ -81,8 +81,8 @@
   "佐賀": {
     "q1": 0.7142857142857143,
     "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 246,
+    "median": 0.875,
+    "sampleSize": 205,
     "reliable": true,
     "source": "nar_pool",
     "ownSampleSize": 15
@@ -90,26 +90,17 @@
   "浦和": {
     "q1": 0.7142857142857143,
     "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 246,
+    "median": 0.875,
+    "sampleSize": 205,
     "reliable": true,
     "source": "nar_pool",
-    "ownSampleSize": 20
-  },
-  "門別": {
-    "q1": 0.7142857142857143,
-    "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 246,
-    "reliable": true,
-    "source": "nar_pool",
-    "ownSampleSize": 11
+    "ownSampleSize": 9
   },
   "_nar_pool": {
     "q1": 0.7142857142857143,
     "q3": 1,
-    "median": 0.8571428571428571,
-    "sampleSize": 246,
+    "median": 0.875,
+    "sampleSize": 205,
     "reliable": true,
     "source": "pool"
   },
@@ -122,9 +113,9 @@
     "source": "pool"
   },
   "_meta": {
-    "periodStart": "2026-10-22",
-    "periodEnd": "2026-12-22",
+    "periodStart": "2026-10-23",
+    "periodEnd": "2026-12-23",
     "months": 2,
-    "generatedAt": "2026-12-21T21:28:00.789Z"
+    "generatedAt": "2026-12-22T17:02:54.145Z"
   }
 }
